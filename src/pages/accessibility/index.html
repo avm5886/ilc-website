@@ -1,0 +1,31 @@
+<!--
+{
+ "title": "Accessibility | Independent Lease Consultants",
+ "description": "ILC wants this website to work for everyone. How the site is built for accessibility and how to tell us if something gets in your way.",
+ "crumb": "Accessibility",
+ "body_class": "page-utility"
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Accessibility</h1>
+    <p class="lead">We want everyone to be able to use this site, on any device, with or without assistive technology.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap prose">
+    <h2 style="margin-top:0">How the site is built</h2>
+    <ul>
+      <li>Pages are plain, structured HTML with headings in order and a "skip to content" link.</li>
+      <li>Every form field has a label. Errors are described in words, not by color alone.</li>
+      <li>Text and controls are designed to meet WCAG 2.1 AA contrast.</li>
+      <li>Everything works with a keyboard, and focus is always visible.</li>
+      <li>Animation is minimal and switches off when your device asks for reduced motion.</li>
+      <li>Pages work without third-party scripts and resize to a phone screen.</li>
+    </ul>
+    <h2>If something doesn't work</h2>
+    <p>Tell us what you were trying to do and what got in the way: <a href="mailto:{{email}}">{{email}}</a>{{#phone}} or <a href="{{tel}}">{{phone}}</a>{{/phone}}. We'll help you with the task directly and fix the page.</p>
+    <p>Anything on this site, including the free tools and checklists, is available {{#phone}}by phone or email{{/phone}}{{^phone}}by email{{/phone}} on request.</p>
+  </div>
+</section>

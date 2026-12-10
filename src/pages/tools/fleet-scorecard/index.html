@@ -1,0 +1,87 @@
+<!--
+{
+ "title": "Fleet Lease Scorecard: 15-Question Fleet Checkup | ILC",
+ "description": "Fifteen yes-or-no questions on lease billing, contract terms, turn-in readiness, DOT driver files and fuel tax. A score for each area and what to fix first.",
+ "crumb": "Fleet lease scorecard",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Fleet lease scorecard</h1>
+    <p class="lead">Fifteen questions, two minutes. Answer for the fleet as it runs today, not as the policy manual says it should. You get a score in five areas and the first thing to fix in the weakest ones.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="score">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>Billing</legend>
+          <ol class="qlist">
+            <li><p id="sc-q1">Is every lessor invoice checked against the lease schedule before it's paid?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q1"><label><input type="radio" name="q1" value="2" id="sc-q1-y"><span>Yes</span></label><label><input type="radio" name="q1" value="1" id="sc-q1-p"><span>Partly</span></label><label><input type="radio" name="q1" value="0" id="sc-q1-n"><span>No</span></label></div></li>
+            <li><p id="sc-q2">Do you compare billed miles to your own GPS or odometer readings?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q2"><label><input type="radio" name="q2" value="2" id="sc-q2-y"><span>Yes</span></label><label><input type="radio" name="q2" value="1" id="sc-q2-p"><span>Partly</span></label><label><input type="radio" name="q2" value="0" id="sc-q2-n"><span>No</span></label></div></li>
+            <li><p id="sc-q3">Is every dispute tracked until the credit memo arrives?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q3"><label><input type="radio" name="q3" value="2" id="sc-q3-y"><span>Yes</span></label><label><input type="radio" name="q3" value="1" id="sc-q3-p"><span>Partly</span></label><label><input type="radio" name="q3" value="0" id="sc-q3-n"><span>No</span></label></div></li>
+          </ol>
+        </fieldset>
+        <fieldset>
+          <legend>Contract</legend>
+          <ol class="qlist" start="4" style="counter-reset:q 3">
+            <li><p id="sc-q4">Can you put your hands on every signed lease schedule today?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q4"><label><input type="radio" name="q4" value="2" id="sc-q4-y"><span>Yes</span></label><label><input type="radio" name="q4" value="1" id="sc-q4-p"><span>Partly</span></label><label><input type="radio" name="q4" value="0" id="sc-q4-n"><span>No</span></label></div></li>
+            <li><p id="sc-q5">Did someone verify your last rate increase against the published index?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q5"><label><input type="radio" name="q5" value="2" id="sc-q5-y"><span>Yes</span></label><label><input type="radio" name="q5" value="1" id="sc-q5-p"><span>Partly</span></label><label><input type="radio" name="q5" value="0" id="sc-q5-n"><span>No</span></label></div></li>
+            <li><p id="sc-q6">Do you know which units come off lease in the next twelve months?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q6"><label><input type="radio" name="q6" value="2" id="sc-q6-y"><span>Yes</span></label><label><input type="radio" name="q6" value="1" id="sc-q6-p"><span>Partly</span></label><label><input type="radio" name="q6" value="0" id="sc-q6-n"><span>No</span></label></div></li>
+          </ol>
+        </fieldset>
+        <fieldset>
+          <legend>Turn-in</legend>
+          <ol class="qlist" start="7" style="counter-reset:q 6">
+            <li><p id="sc-q7">Do you have dated photos of every unit from the last sixty days?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q7"><label><input type="radio" name="q7" value="2" id="sc-q7-y"><span>Yes</span></label><label><input type="radio" name="q7" value="1" id="sc-q7-p"><span>Partly</span></label><label><input type="radio" name="q7" value="0" id="sc-q7-n"><span>No</span></label></div></li>
+            <li><p id="sc-q8">Are trucks photographed at pickup, return and swap?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q8"><label><input type="radio" name="q8" value="2" id="sc-q8-y"><span>Yes</span></label><label><input type="radio" name="q8" value="1" id="sc-q8-p"><span>Partly</span></label><label><input type="radio" name="q8" value="0" id="sc-q8-n"><span>No</span></label></div></li>
+            <li><p id="sc-q9">Was your last turn-in bill reviewed line by line before it was paid?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q9"><label><input type="radio" name="q9" value="2" id="sc-q9-y"><span>Yes</span></label><label><input type="radio" name="q9" value="1" id="sc-q9-p"><span>Partly</span></label><label><input type="radio" name="q9" value="0" id="sc-q9-n"><span>No</span></label></div></li>
+          </ol>
+        </fieldset>
+        <fieldset>
+          <legend>DOT driver files</legend>
+          <ol class="qlist" start="10" style="counter-reset:q 9">
+            <li><p id="sc-q10">Could you produce any driver's qualification file in five minutes?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q10"><label><input type="radio" name="q10" value="2" id="sc-q10-y"><span>Yes</span></label><label><input type="radio" name="q10" value="1" id="sc-q10-p"><span>Partly</span></label><label><input type="radio" name="q10" value="0" id="sc-q10-n"><span>No</span></label></div></li>
+            <li><p id="sc-q11">Is every driver's annual motor vehicle record less than twelve months old?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q11"><label><input type="radio" name="q11" value="2" id="sc-q11-y"><span>Yes</span></label><label><input type="radio" name="q11" value="1" id="sc-q11-p"><span>Partly</span></label><label><input type="radio" name="q11" value="0" id="sc-q11-n"><span>No</span></label></div></li>
+            <li><p id="sc-q12">Are Clearinghouse queries run on schedule, with consents on file?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q12"><label><input type="radio" name="q12" value="2" id="sc-q12-y"><span>Yes</span></label><label><input type="radio" name="q12" value="1" id="sc-q12-p"><span>Partly</span></label><label><input type="radio" name="q12" value="0" id="sc-q12-n"><span>No</span></label></div></li>
+          </ol>
+        </fieldset>
+        <fieldset>
+          <legend>Fuel tax and data</legend>
+          <ol class="qlist" start="13" style="counter-reset:q 12">
+            <li><p id="sc-q13">Do IFTA miles come from GPS rather than trip sheets?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q13"><label><input type="radio" name="q13" value="2" id="sc-q13-y"><span>Yes</span></label><label><input type="radio" name="q13" value="1" id="sc-q13-p"><span>Partly</span></label><label><input type="radio" name="q13" value="0" id="sc-q13-n"><span>No</span></label></div></li>
+            <li><p id="sc-q14">Are tolls and fuel card charges matched to where the trucks actually were?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q14"><label><input type="radio" name="q14" value="2" id="sc-q14-y"><span>Yes</span></label><label><input type="radio" name="q14" value="1" id="sc-q14-p"><span>Partly</span></label><label><input type="radio" name="q14" value="0" id="sc-q14-n"><span>No</span></label></div></li>
+            <li><p id="sc-q15">Do you know your cost per mile for each unit?</p><div class="seg" role="radiogroup" aria-labelledby="sc-q15"><label><input type="radio" name="q15" value="2" id="sc-q15-y"><span>Yes</span></label><label><input type="radio" name="q15" value="1" id="sc-q15-p"><span>Partly</span></label><label><input type="radio" name="q15" value="0" id="sc-q15-n"><span>No</span></label></div></li>
+          </ol>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap grid-2">
+    <div>
+      <h2>How to read your score</h2>
+      <p>Each "yes" is two points, each "partly" is one. An area at full marks is being run on purpose. An area below half is being run on trust: trust that the lessor bills correctly, that the truck will go back clean, that the files are complete.</p>
+      <p>Most fleets we meet score well in the area their manager came up through, and poorly in the one that belongs to nobody.</p>
+    </div>
+    <div>
+      <h2>What to do with it</h2>
+      <ul class="checks">
+        <li>Take the weakest area and fix one question, not three.</li>
+        <li>Use the matching free tool to see the size of the gap: the <a href="/tools/invoice-check/">invoice self-check</a>, the <a href="/tools/turn-in-planner/">turn-in planner</a> or the <a href="/tools/dq-file-checker/">DQ file checker</a>.</li>
+        <li>Or send the scorecard to us and we'll tell you what we'd do first.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{{cta|Rather have us find out?|The free invoice audit answers the billing questions with your real documents, in about two weeks.|Get the free audit|/free-invoice-audit/|Talk it through|/request/#call-back}}

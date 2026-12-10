@@ -1,0 +1,45 @@
+<!--
+{
+ "title": "Start a Request | ILC Front Desk",
+ "description": "One place to start anything with ILC: a free audit, a letter check, a quote review, a client invoice question, a new driver or a document drop.",
+ "crumb": "Start a request",
+ "robots": "noindex, follow",
+ "body_class": "page-page",
+ "section": "clients",
+ "scripts": ["request"]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Start a request</h1>
+    <p class="lead">Choose what you need. Every request gets a reference number on screen. {{#phone}}Prefer to talk? Call <a href="{{tel}}">{{phone}}</a>.{{/phone}}{{^phone}}Prefer to talk? Choose "Ask for a call back" and we'll ring you.{{/phone}}</p>
+  </div>
+</section>
+
+<section class="section" id="request-desk">
+  <div class="wrap">
+    <div class="req-groups" id="request-picker">
+      <noscript><p>This page needs JavaScript to show the request form. You can also email <a href="mailto:{{email}}">{{email}}</a>{{#phone}} or call {{phone}}{{/phone}}.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split split-7-5">
+    <div id="request-form" hidden></div>
+    <aside>
+      <div class="contact-card">
+        <dl>
+          <div><dt>What happens next</dt><dd>Your request lands on our front desk board with its reference number and is assigned by type. A person reads it and replies.</dd></div>
+          <div><dt>Documents</dt><dd>We send a private upload link. Please don't email driver documents or anything with a Social Security number.</dd></div>
+          {{#phone}}<div><dt>Phone</dt><dd><a href="{{tel}}">{{phone}}</a></dd></div>{{/phone}}
+          <div><dt>Email</dt><dd><a href="mailto:{{email}}">{{email-wbr}}</a></dd></div>
+          <div><dt>Hours</dt><dd>{{hours}}</dd></div>
+        </dl>
+      </div>
+      <p class="small muted" style="margin-top:1.2rem">Used one of the <a href="/tools/">free tools</a>? Press "Send this to ILC" on the tool and your numbers arrive attached to the request.</p>
+    </aside>
+  </div>
+</section>
+<script type="application/json" id="request-data">{{data|requests.json}}</script>

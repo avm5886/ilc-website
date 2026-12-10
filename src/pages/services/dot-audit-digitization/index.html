@@ -1,0 +1,97 @@
+<!--
+{
+ "title": "DOT Driver File Audit & Digitization | Mock Audit | ILC",
+ "description": "A fixed-fee project: every driver qualification file audited on site against 49 CFR Part 391, a one-page summary per driver, and the records made digital.",
+ "crumb": "DOT audit & digitization",
+ "body_class": "page-service page-services",
+ "service": {"name": "DOT driver file audit and digitization", "serviceType": "DOT compliance audit"},
+ "faq": [
+  ["How long does it take?", "For a carrier with about thirty drivers, roughly six on-site days spread over six weeks, which leaves time between visits to collect what is missing. Smaller fleets take less. You get the schedule with the quote."],
+  ["What do you need from us?", "Access to the files as they are, a current driver list, and one person who can answer questions and chase drivers for documents. You don't need to tidy anything first; the state the files are in is part of what we report."],
+  ["Where do the digital files live when you're done?", "Where you choose: your Microsoft 365 or SharePoint, another system you already use, or a drive we hand over. They are yours either way."],
+  ["Is this the same as an FMCSA audit?", "No. It is a private review that tells you what a federal or state auditor would find in your driver files, while there is still time to fix it. We don't issue ratings and we don't report to any agency."],
+  ["What stays with us?", "Your drug and alcohol program's designated employer representative remains someone at your company. We support the program's records but don't act as the representative, and we don't certify forklift or equipment operators."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>DOT driver file audit and digitization</h1>
+    <p class="lead">Your safety manager retired, the outside consultant stopped answering, or the insurer is asking questions. We read every driver file against the regulation, tell you where each one stands, and move the whole program out of the cabinet.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap section-split">
+    <aside class="sticky">
+      <h2 style="font-size:var(--fs-4)">When fleets call us</h2>
+      <ul class="checks compact">
+        <li>The person who ran safety has left</li>
+        <li>An audit or warning letter arrived</li>
+        <li>Insurance renewal is coming</li>
+        <li>The company was bought, or bought another</li>
+        <li>Nobody can say which files are complete</li>
+      </ul>
+      <h2 style="font-size:var(--fs-4)">What you get</h2>
+      <ul class="checks compact">
+        <li>Every file audited against Part 391</li>
+        <li>A one-page summary per driver</li>
+        <li>A list of gaps, in priority order</li>
+        <li>Digital files in a system you own</li>
+        <li>A closing report you can give an insurer</li>
+      </ul>
+      <p><a class="btn btn-primary" href="/request/#dot-audit-quote">Scope an audit</a></p>
+      <p class="small muted">Fixed fee, quoted before we start.</p>
+    </aside>
+    <div class="prose">
+      <h2 style="margin-top:0">What the audit covers</h2>
+      <p>For each driver, we open the file and check it against what 49 CFR Parts 391 and 382 require: the application, the hiring investigation, motor vehicle records at hire and each year since, the annual reviews, medical certification, the road test or its equivalent, and for CDL drivers the Clearinghouse queries, consents and drug and alcohol program records.</p>
+      <p>We also check the carrier itself: who FMCSA lists as the company official, whether the registration update is current, and whether the contacts on your fuel tax and registration accounts still work there.</p>
+
+      <div class="figure">
+        <div class="mock" aria-label="Illustration of a one-page driver file summary with example data">
+          <div class="bar">Driver file summary <span>Example data</span></div>
+          <div class="scroll">
+            <table>
+              <thead><tr><th>Requirement</th><th>Rule</th><th>Status</th><th>Date</th><th>Source</th></tr></thead>
+              <tbody>
+                <tr><td>Application for employment</td><td>391.21</td><td><span class="pill ok">On file</span></td><td>Mar 2021</td><td>Paper file</td></tr>
+                <tr><td>Annual motor vehicle record</td><td>391.25(a)</td><td><span class="pill flag">Overdue</span></td><td>Sep 2025</td><td>Paper file</td></tr>
+                <tr><td>Annual review of the record</td><td>391.25(c)</td><td><span class="pill flag">Missing</span></td><td></td><td></td></tr>
+                <tr><td>Medical certification</td><td>391.45</td><td><span class="pill soon">Due in 41 days</span></td><td>Jan 2027</td><td>Driving record</td></tr>
+                <tr><td>Clearinghouse limited query</td><td>382.701(b)</td><td><span class="pill ok">On file</span></td><td>May 2026</td><td>Clearinghouse</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="mock-foot">One page per driver: what the rule requires, what the file shows, and where we found it.</p>
+        </div>
+      </div>
+
+      <h2>How the project runs</h2>
+      <ol>
+        <li><strong>Scoping call.</strong> Driver count, locations, where the files are, what prompted this. A fixed fee and a schedule follow.</li>
+        <li><strong>On-site days.</strong> We read and scan every file. You see a running list of what is missing after each visit.</li>
+        <li><strong>Between visits.</strong> Your office collects the missing documents; we run the records and queries that can be run.</li>
+        <li><strong>Driver summaries.</strong> One page per driver, graded by urgency, so the worst files get fixed first.</li>
+        <li><strong>Digital files.</strong> A folder per driver with a checklist that mirrors the regulation, in the system you chose.</li>
+        <li><strong>Closing report.</strong> Where the program stood, where it stands now, and what has to happen every month to keep it there.</li>
+      </ol>
+
+      <h2>After the audit</h2>
+      <p>Some fleets take the files and run the program themselves, with the checklist and the calendar we leave behind. Most keep us on to run the clocks: annual records, queries, expirations, new hires and terminations. That is <a href="/services/dot-compliance/">DOT compliance and driver files</a>, on a monthly retainer.</p>
+
+      <h2>Questions fleets ask</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="section-head"><h2>Related</h2></div>
+    {{related|/tools/dq-file-checker/|/insights/driver-qualification-file-checklist/|/services/dot-compliance/}}
+  </div>
+</section>
+
+{{cta|Not sure it's bad enough for an audit?|Send a roster and five files. We score them against Part 391 for free, and you'll know.|Request the free health check|/request/#dq-file-health-check|Scope a full audit|/request/#dot-audit-quote}}

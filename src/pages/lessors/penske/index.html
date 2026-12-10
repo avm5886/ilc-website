@@ -1,0 +1,72 @@
+<!--
+{
+ "title": "Penske Lease Invoice Audit & Dispute Help | ILC",
+ "description": "Independent audits of Penske full-service lease invoices and statements. CPI adjustments verified, repair rebills screened, credits tracked to the memo.",
+ "crumb": "Fleets leasing from Penske",
+ "body_class": "page-page page-who",
+ "section": "who",
+ "service": {"name": "Penske lease invoice auditing", "serviceType": "Fleet lease invoice auditing"},
+ "faq": [
+  ["Is ILC part of Penske?", "No. ILC is an independent consulting firm hired by fleets. We are not affiliated with or endorsed by Penske."],
+  ["Our rates went up in the annual adjustment. Can that be checked?", "Yes. Each adjusted unit is checked against the published index for the base month in its own schedule, and against any cap or freeze. Try the <a href=\"/tools/cpi-rate-checker/\">CPI rate increase checker</a> for one unit, or send us the letter for a free check."],
+  ["Penske says a repair was our damage. How do we know?", "Ask for the repair order and photos. Under a full-service lease, wear is the lessor's cost and damage, road hazard and operator error are the customer's. The repair order shows which the technician found, and why."],
+  ["What do you need to start?", "Three months of invoices and your lease schedules. Read-only access to the customer portal lets us pull invoices, statements and reports ourselves."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Independent audits of Penske lease invoices</h1>
+    <p class="lead">If you lease trucks from Penske, we check every invoice and statement against your schedules, verify each annual adjustment, screen every repair rebill, and track each credit until it is applied.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap section-split">
+    <aside class="sticky">
+      <h2 style="font-size:var(--fs-4)">What we review</h2>
+      <ul class="checks compact">
+        <li>Full-service lease invoices</li>
+        <li>Monthly statements and aging</li>
+        <li>Annual rate adjustments</li>
+        <li>Repair and damage rebills</li>
+        <li>Rentals and substitutes</li>
+        <li>Fuel, tolls, taxes and fees</li>
+      </ul>
+      <p><a class="btn btn-primary" href="/free-invoice-audit/">Get a free invoice audit</a></p>
+    </aside>
+    <div class="prose">
+      <h2 style="margin-top:0">Where to look on a Penske account</h2>
+      <ul>
+        <li><strong>The annual adjustment.</strong> Rates typically move once a year by a consumer price index. The index, the base month, the share adjusted and any cap are in your agreement, and each can be checked. <a href="/insights/cpi-escalators-truck-leases/">How CPI escalators work</a>.</li>
+        <li><strong>Wear versus damage.</strong> Tires, glass, tows with no cause recorded, and small body parts are where rebills cluster. <a href="/insights/wear-vs-damage-full-service-lease/">Who pays for what</a>.</li>
+        <li><strong>Scheduled service billed as a repair.</strong> Work done at a service interval is maintenance.</li>
+        <li><strong>The statement.</strong> Past-due notices on invoices that are in dispute, and credits that were issued but never applied.</li>
+        <li><strong>Mileage.</strong> Billed miles against your telematics.</li>
+        <li><strong>Units after return.</strong> Charges that continue past the out-service date.</li>
+      </ul>
+
+      <h2>Disputes, filed where they count</h2>
+      <p>Each lessor has a required lane for billing disputes, and a dispute sent anywhere else may not be treated as one. We file each dispute in the channel your account requires, with the schedule page or repair order attached, and keep a register of every item, the last response and the next follow-up date.</p>
+      <p>We are also selective. A chipped windshield or a curbed tire is the customer's cost, and disputing it weakens the disputes that matter. Clear failures, scheduled work billed as repairs and damage caused by a mechanical fault are the ones worth sending.</p>
+
+      <h2>At renewal</h2>
+      <p>Replacement cycles, specifications, adjustment terms, maintenance scope and turn-in conditions, negotiated with your repair history and real mileage on the table. See <a href="/services/lease-negotiation/">lease negotiation</a>.</p>
+
+      <h2>Questions</h2>
+      {{faq}}
+
+      <p class="small muted">ILC is not affiliated with, endorsed by, or acting on behalf of Penske Truck Leasing. Penske is a trademark of its owner and is used here only to describe the invoices we review for our clients.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="section-head"><h2>Check it yourself first</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Send three months of Penske invoices.|And your schedules. Written findings in about two weeks: what's wrong, what it's worth, what to dispute first.|Get the free audit|/free-invoice-audit/|Check a rate increase|/tools/cpi-rate-checker/}}

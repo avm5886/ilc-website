@@ -1,0 +1,8 @@
+# Old Wix addresses (read from the live site on 2026-12-10) -> new pages.
+# /services and /contact keep the same path on the new site, so they need no rule.
+/blog                     /insights/        301
+/blog/*                   /insights/        301
+/post/*                   /insights/        301
+/about-us                 /about/           301
+/privacy-policy           /privacy/         301
+/accessibility-statement  /accessibility/   301

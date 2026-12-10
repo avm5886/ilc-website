@@ -1,0 +1,75 @@
+<!--
+{
+ "title": "Fleet Maintenance & Repair Cost Control | ILC",
+ "description": "Repair approvals routed to the right manager, every lessor rebill screened for wear versus damage, and a repair history per unit that shows the pattern.",
+ "crumb": "Maintenance & repair cost control",
+ "body_class": "page-service page-services",
+ "service": {"name": "Fleet maintenance and repair cost control", "serviceType": "Fleet maintenance cost management"},
+ "faq": [
+  ["Our lease is full-service. Why are we paying for repairs at all?", "Because a full-service lease covers wear, not damage, and the lessor decides which is which when it writes the invoice. Some of those decisions are right. The ones that are not are worth disputing, and you can only tell them apart by reading the repair order."],
+  ["Who should approve a repair estimate?", "Someone at the location who can say whether the event happened. A controller cannot know whether a liftgate was bent by a forklift. Routing the estimate to the right person, with a deadline, is most of the fix."],
+  ["Do you work with owned fleets and outside shops?", "Yes. For owned equipment we review vendor invoices against the estimate and the unit's history, and build the repair record by truck."],
+  ["Will this slow repairs down?", "No. Safety and out-of-service repairs go ahead. The approval step applies to billable work that can wait a few hours for a yes."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Maintenance and repair cost control</h1>
+    <p class="lead">Repairs are the one part of fleet cost that arrives one invoice at a time, approved by whoever answers the phone. We put an approval path in front of them, screen every bill behind them, and keep the history by truck.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap section-split">
+    <aside class="sticky">
+      <h2 style="font-size:var(--fs-4)">Who it's for</h2>
+      <p>Leased fleets paying repair rebills on top of a full-service lease, and owned fleets whose repair spend lives in a stack of vendor invoices.</p>
+      <h2 style="font-size:var(--fs-4)">What you get</h2>
+      <ul class="checks compact">
+        <li>Repair approvals routed by location</li>
+        <li>Every rebill screened: wear or damage</li>
+        <li>Disputes filed with the repair order</li>
+        <li>A repair history for every unit</li>
+        <li>A monthly report on what repairs cost per mile</li>
+      </ul>
+      <p><a class="btn btn-primary" href="/free-invoice-audit/">Start with a free audit</a></p>
+    </aside>
+    <div class="prose">
+      <h2 style="margin-top:0">Three places repair money leaks</h2>
+      <h3>Before the repair: nobody with the facts says yes</h3>
+      <p>The shop calls with an estimate. Whoever takes the call approves it, because the truck is needed tomorrow. Nobody asks whether the damage happened on your watch, whether the lease covers it, or whether the same part was replaced in March.</p>
+      <h3>On the invoice: wear billed as damage</h3>
+      <p>Under a full-service lease, wear is the lessor's cost and damage is yours. Tires, brakes, glass, tows and small body parts sit on the line between the two, and the invoice puts them on your side by default.</p>
+      <h3>After it's paid: no memory</h3>
+      <p>Without a history per unit, the third repair to the same liftgate looks like the first. The truck that should have been replaced a year ago keeps running because nobody added it up.</p>
+
+      <h2>What we put in place</h2>
+      <ul>
+        <li><strong>An approval path.</strong> Estimates go to the manager for that location, with the unit's recent repairs beside them. Approvals and refusals are recorded.</li>
+        <li><strong>A rebill screen.</strong> Every billed repair is read against your lease and sorted: covered, yours, or needs the repair order. Standing rules for your fleet are written down once and applied every time.</li>
+        <li><strong>Evidence requests.</strong> Where the cause is unclear, we ask the lessor for the repair order and photos before anything is paid.</li>
+        <li><strong>Disputes.</strong> Wear billed as damage, scheduled service billed as a repair, and damage caused by a mechanical failure go back with the documents attached.</li>
+        <li><strong>A repair history.</strong> Every repair filed by unit and component, with repeat repairs and high-cost trucks flagged.</li>
+        <li><strong>A monthly view.</strong> Repair spend by unit, by location and per mile, in a <a href="/services/fleet-hubs/">fleet hub</a>.</li>
+      </ul>
+
+      <div class="callout">
+        <p><strong>What a valid dispute looks like.</strong> A part that failed on its own. A scheduled service billed as a repair. A tire destroyed by a seized brake. What usually isn't one: a stone-chipped windshield, a curbed tire, a mirror bracket bent in a yard. Knowing the difference keeps your disputes credible. Look up any line in the <a href="/tools/lessor-charge-decoder/">charge decoder</a>.</p>
+      </div>
+
+      <h2>Questions fleets ask</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="section-head"><h2>Related</h2></div>
+    {{related|/insights/wear-vs-damage-full-service-lease/|/services/invoice-auditing/|/services/fleet-automation/}}
+  </div>
+</section>
+
+{{cta|How much of last quarter's repair spend was really yours?|The free audit reads three months of invoices, repairs included, and tells you.|Get the free audit|/free-invoice-audit/|Look up a charge|/tools/lessor-charge-decoder/}}

@@ -1,0 +1,402 @@
+[
+ {
+  "slug": "linen-uniform",
+  "name": "Linen & uniform routes",
+  "title": "Fleet Lease Audits for Linen & Uniform Route Fleets | ILC",
+  "description": "Route fleets with mixed Ryder and Penske schedules, constant swaps and a sub unit always in the mix. ILC audits every invoice and keeps the unit list straight.",
+  "card": "Multi-location route fleets with mixed schedules, frequent swaps, and a sub unit always somewhere in the mix.",
+  "h1": "Lease audits for linen and uniform route fleets",
+  "lead": "Route trucks run six days a week from several plants, on schedules signed in different years with different lessors. Units swap between locations faster than the invoices can follow.",
+  "fleet": "Step vans and straight trucks across several plants, usually leased from both Ryder and Penske, with rentals covering peak weeks and shop days.",
+  "problems": [
+   "<strong>Location swaps.</strong> A truck moves plants in March and is billed to both in April.",
+   "<strong>Substitute units.</strong> A sub covers a truck in the shop and arrives on the statement as a rental.",
+   "<strong>Approvals by location.</strong> Each plant manager approves repairs their own way, so the same repair is paid in one city and disputed in another.",
+   "<strong>Mixed schedules.</strong> Trucks of the same age carry different rates and different CPI terms."
+  ],
+  "what_we_do": [
+   [
+    "A unit list that is right.",
+    "Every truck tied to its schedule, location and lessor, updated when a swap is reported."
+   ],
+   [
+    "Every invoice reviewed before payment.",
+    "Fixed charges, mileage, subs, rebills and fees checked for each location."
+   ],
+   [
+    "Repair approvals routed by location.",
+    "One approval flow, so a rebill reaches the person who can say whether the damage happened."
+   ],
+   [
+    "One weekly review per location.",
+    "Each plant sees its own invoices, disputes and credits on one page."
+   ]
+  ],
+  "story": "For a uniform and linen route business with plants in three cities, ILC audits invoices from both lessors, files its fuel tax, follows up roadside inspections, and routes each repair approval to the manager at the right location. For another multi-location linen fleet, every location gets its own weekly review listing the invoices that belong to it.",
+  "links": [
+   [
+    "/services/invoice-auditing/",
+    "Invoice auditing"
+   ],
+   [
+    "/insights/substitute-vehicle-charges/",
+    "When a sub should be free"
+   ],
+   [
+    "/services/maintenance-cost-control/",
+    "Repair approvals by location"
+   ]
+  ],
+  "cta": "See what three months of route-fleet invoices are hiding."
+ },
+ {
+  "slug": "beverage-distribution",
+  "name": "Beverage distribution",
+  "title": "Fleet Lease & DOT Support for Beverage Distributors | ILC",
+  "description": "Bay trucks and tractors on tight delivery windows. ILC audits lease invoices, documents every unit before turn-in and keeps driver files audit-ready.",
+  "card": "Bay trucks and tractors on tight delivery windows, where a sub unit in the shop becomes a billing problem fast.",
+  "h1": "Lease, turn-in and DOT support for beverage distributors",
+  "lead": "Side-loaders and tractors that cannot miss a delivery window, drivers who are in and out of the cab all day, and trucks that come off lease looking like they worked for a living.",
+  "fleet": "Bay trucks, tractors and trailers on full-service leases, often several DOT numbers under one ownership, with dash cameras on the road and nothing covering the yard.",
+  "problems": [
+   "<strong>Turn-in exposure.</strong> Beverage bodies take dents. Without dated photos, every one of them is yours at term end.",
+   "<strong>Downtime billing.</strong> A truck in the shop means a sub, a rental or a missed route, and the invoice rarely says which.",
+   "<strong>Seasonal rentals.</strong> Summer units that should have gone back in September are still billing in November.",
+   "<strong>Driver turnover.</strong> New drivers every month means qualification files that are always one hire behind."
+  ],
+  "what_we_do": [
+   [
+    "A condition record on every truck.",
+    "The QR Fleet Record Program: drivers scan and photograph, and each unit builds a dated history."
+   ],
+   [
+    "Invoices audited against the lease.",
+    "Subs, rentals, rebills and fees checked before payment."
+   ],
+   [
+    "Rental returns tracked.",
+    "Every rental has an expected return date and someone watching it."
+   ],
+   [
+    "Driver files kept current.",
+    "Intake packets for new hires, and the annual clocks run on a list."
+   ]
+  ],
+  "story": "A regional carrier with beverage trucks in its fleet has had drivers scanning a QR code for vehicle checks for more than a year: full inspections, windshield, tire and toll-tag checks on a monthly rotation. Missed scans go to dispatch for tractors and to the beverage supervisor for delivery trucks, so there is always a person who follows up.",
+  "links": [
+   [
+    "/services/fleet-record-program/",
+    "QR Fleet Record Program"
+   ],
+   [
+    "/tools/turn-in-planner/",
+    "Lease turn-in planner"
+   ],
+   [
+    "/services/dot-compliance/",
+    "DOT compliance"
+   ]
+  ],
+  "cta": "Find out what your lessor invoices and your next turn-in are really worth."
+ },
+ {
+  "slug": "food-dairy",
+  "name": "Food, ice cream & dairy",
+  "title": "Fleet Lease Audits for Food, Ice Cream & Dairy Fleets | ILC",
+  "description": "Reefer units, branch fleets and seasonal peaks complicate every lease statement. ILC audits invoices, checks reefer and fuel billing and files fuel tax.",
+  "card": "Reefer units and branch fleets where fuel, rentals and seasonal demand complicate every statement.",
+  "h1": "Lease audits for food, ice cream and dairy fleets",
+  "lead": "Refrigerated trucks cost more to lease, more to fix and more to rent. The statement has more lines on it, and more of them are wrong.",
+  "fleet": "Reefer straight trucks and tractors at several branches on full-service leases, with summer rentals and a fuel bill that includes the refrigeration unit.",
+  "problems": [
+   "<strong>Reefer billing.</strong> Engine-hour charges and refrigeration repairs follow their own terms, which few people have read.",
+   "<strong>Wear billed as damage.</strong> Tires, glass and small body parts arrive as customer repairs.",
+   "<strong>Peak rentals.</strong> Seasonal units are rented at one rate and billed at another.",
+   "<strong>Reefer fuel.</strong> Fuel burned by the refrigeration unit is taxed as if it moved the truck."
+  ],
+  "what_we_do": [
+   [
+    "Every invoice against the schedule.",
+    "Including reefer hours against the hour meter."
+   ],
+   [
+    "Rebills screened.",
+    "Wear separated from damage on each repair, with the repair order as the proof."
+   ],
+   [
+    "Rental rates checked.",
+    "Each rental against the pricing your lease promises."
+   ],
+   [
+    "Fuel tax filed properly.",
+    "IFTA from telematics miles, with refrigeration fuel treated correctly."
+   ]
+  ],
+  "story": "A regional ice cream fleet on a full-service lease wanted to know whether the repairs it was billed for were really its to pay. A line-by-line look back separated damage from wear, and the items that looked like wear went to the lessor as disputes with the repair orders attached.",
+  "links": [
+   [
+    "/services/invoice-auditing/",
+    "Invoice auditing"
+   ],
+   [
+    "/insights/wear-vs-damage-full-service-lease/",
+    "Wear versus damage"
+   ],
+   [
+    "/services/fuel-tax/",
+    "IFTA and fuel tax"
+   ]
+  ],
+  "cta": "Send three months of reefer-fleet invoices and see what comes back."
+ },
+ {
+  "slug": "building-products-manufacturing",
+  "name": "Building products & manufacturing",
+  "title": "Fleet Lease Consulting for Manufacturers & Plant Fleets | ILC",
+  "description": "Plant fleets with corporate buyers, replacement cycles tied to plant approvals and CPI letters every July. ILC audits, negotiates and reports by site.",
+  "card": "Plant fleets with corporate buyers, replacement cycles tied to plant approvals, and CPI letters every July.",
+  "h1": "Lease consulting for manufacturers and plant fleets",
+  "lead": "The fleet exists to move what the plant makes. Nobody at the plant was hired to read lease schedules, and corporate wants one clean report across every site.",
+  "fleet": "Tractors, flatbeds and yard equipment at one or more plants, leased under corporate agreements, with drivers employed by the plant.",
+  "problems": [
+   "<strong>Annual CPI letters.</strong> Increases arrive on the same date every year and are approved without anyone checking the index.",
+   "<strong>Replacement timing.</strong> Units run past term because the plant approval is slow, at holdover rates.",
+   "<strong>Site-by-site inconsistency.</strong> Two plants, two lessor branches, two sets of habits.",
+   "<strong>Driver files at the plant.</strong> HR owns hiring, safety owns the trucks, and the qualification file sits between them."
+  ],
+  "what_we_do": [
+   [
+    "CPI adjustments verified.",
+    "Each adjusted unit checked against the index, the base month and the cap in its own schedule."
+   ],
+   [
+    "Replacement cycles planned.",
+    "Lease end dates on a calendar, quotes requested early, specifications matched to the work."
+   ],
+   [
+    "One report across sites.",
+    "Invoices reviewed, disputes open, credits recovered, by plant and in total."
+   ],
+   [
+    "Driver compliance by location.",
+    "A roster and file status for each site, with one person named for each."
+   ]
+  ],
+  "story": "Two fleets received the same annual CPI adjustment on the same day. Every adjusted unit was checked against the published index for its base month and against the freeze and cap in its schedule. The lessor had it right, and both managers approved the increase in an afternoon with the math in hand. Knowing an invoice is correct is a result too.",
+  "links": [
+   [
+    "/tools/cpi-rate-checker/",
+    "CPI rate increase checker"
+   ],
+   [
+    "/services/lease-negotiation/",
+    "Lease negotiation"
+   ],
+   [
+    "/services/fleet-hubs/",
+    "Fleet hubs and reporting"
+   ]
+  ],
+  "cta": "Start with the invoices from one plant."
+ },
+ {
+  "slug": "intermodal-drayage",
+  "name": "Intermodal & drayage",
+  "title": "Fleet Lease Audits for Intermodal & Drayage Carriers | ILC",
+  "description": "Weekly rental pools, monthly location leases and replacement awards across several yards. ILC audits invoices and documents every unit before it goes back.",
+  "card": "Weekly rental pools, monthly location leases and replacement awards across several yards and states.",
+  "h1": "Lease audits for intermodal and drayage carriers",
+  "lead": "Day cabs running port and rail lanes in three or four states, a weekly rental pool that flexes with volume, and a turn-in bill waiting behind every replacement award.",
+  "fleet": "Tractors on monthly leases at several yards, a weekly rental pool, units from more than one lessor, and tolls in every direction.",
+  "problems": [
+   "<strong>Overlapping rentals.</strong> Two rental invoices covering the same unit for the same days.",
+   "<strong>Fixed charges off schedule.</strong> A rate a few dollars high on one tractor, repeated every month.",
+   "<strong>Turn-in bills.</strong> A group of tractors goes back over ten weeks and each one comes with a damage estimate.",
+   "<strong>Tolls and highway taxes.</strong> New York, New Jersey and Connecticut each want their own return."
+  ],
+  "what_we_do": [
+   [
+    "Every invoice reviewed first.",
+    "A Pay, Hold or Dispute status on each one before your payables desk sees it."
+   ],
+   [
+    "Rental periods reconciled.",
+    "Each rental matched to its out and in dates and to the unit it covered."
+   ],
+   [
+    "A photo record before turn-in.",
+    "QR scans by drivers, filed per truck, with a weekly list of units still undocumented."
+   ],
+   [
+    "Fuel and highway-use returns.",
+    "IFTA and state returns built from GPS miles."
+   ]
+  ],
+  "story": "A regional drayage carrier had sixteen tractors coming off lease within about ten weeks. Every truck got a QR code, drivers photographed their own units, and a weekly report named the trucks that still had no record, so the gaps could be closed before each return date.",
+  "links": [
+   [
+    "/services/turn-in-and-rentals/",
+    "Turn-in, rental and damage support"
+   ],
+   [
+    "/services/fleet-record-program/",
+    "QR Fleet Record Program"
+   ],
+   [
+    "/services/toll-fuel-reconciliation/",
+    "Toll and fuel reconciliation"
+   ]
+  ],
+  "cta": "Send three months of lease and rental invoices."
+ },
+ {
+  "slug": "wholesale-distribution",
+  "name": "Wholesale & tire distribution",
+  "title": "Lease Invoice Auditing for Distribution Fleets | ILC",
+  "description": "Distribution networks with hundreds of lessor invoices a month and an AP system that rejects what it cannot match. ILC runs rejections, disputes and credits.",
+  "card": "Distribution networks with hundreds of invoices a month and an AP system that rejects the wrong ones.",
+  "h1": "Lease invoice auditing for distribution networks",
+  "lead": "Dozens of locations, hundreds of lessor invoices a month, and an accounts payable system that rejects whatever it cannot match. Somebody has to own what happens next.",
+  "fleet": "Box trucks and tractors at many distribution centers under a national lease agreement, with centralized payables and local operations.",
+  "problems": [
+   "<strong>Rejected invoices.</strong> The payables system kicks an invoice out and nobody tells the lessor why.",
+   "<strong>Three lists.</strong> Rejections, disputes and credit memos live in different places.",
+   "<strong>Units moving between centers.</strong> The billing location is a quarter behind the truck.",
+   "<strong>Decals and turn-ins.</strong> End-of-lease charges arrive long after the unit left."
+  ],
+  "what_we_do": [
+   [
+    "A weekly rejections review.",
+    "Each rejected invoice gets a reason, an owner and a next step."
+   ],
+   [
+    "A weekly disputes review.",
+    "Every open dispute carries the lessor's last answer and its age."
+   ],
+   [
+    "Credit memos matched.",
+    "Each credit tied to the invoice it corrects and sent on to clear the rejection."
+   ],
+   [
+    "Escalation on a clock.",
+    "Late answers go up the lessor's chain on a set schedule."
+   ]
+  ],
+  "story": "A national distributor's payables system rejected lessor invoices it could not match, and the backlog had no owner. Two weekly reviews, one for rejections and one for disputes, turned it into a pipeline with an age on every item and a named next step.",
+  "links": [
+   [
+    "/services/invoice-auditing/",
+    "Invoice auditing"
+   ],
+   [
+    "/services/fleet-automation/",
+    "Fleet office automation"
+   ],
+   [
+    "/insights/how-to-dispute-a-lessor-invoice/",
+    "How to dispute a lessor invoice"
+   ]
+  ],
+  "cta": "Start with a sample of rejected invoices."
+ },
+ {
+  "slug": "warehousing-logistics",
+  "name": "Warehousing & logistics",
+  "title": "DOT Compliance & Fleet Systems for Logistics Companies | ILC",
+  "description": "Owned and leased equipment under one DOT program that has to survive an audit. ILC audits driver files, makes the records digital and keeps them current.",
+  "card": "Owned and leased equipment under one DOT program, sometimes two USDOT numbers, and a paper file cabinet.",
+  "h1": "DOT compliance and fleet systems for warehousing and logistics",
+  "lead": "The trucks are a service your customers buy with the warehouse space. The DOT program behind them often lives in a cabinet and in the memory of one person.",
+  "fleet": "Tractors, straight trucks and a large trailer count, owned or leased, often under more than one USDOT number, with thirty or more drivers.",
+  "problems": [
+   "<strong>Paper driver files.</strong> Nobody can say in a minute which files are complete.",
+   "<strong>Key-person risk.</strong> The safety manager or outside consultant who knew everything is gone.",
+   "<strong>Registrations.</strong> Biennial updates, UCR and fuel tax accounts listed under old contacts.",
+   "<strong>Fuel and tolls unchecked.</strong> Cards and transponders that nobody reconciles to the trucks."
+  ],
+  "what_we_do": [
+   [
+    "An on-site file audit.",
+    "Every driver file read against Part 391, with a one-page summary per driver."
+   ],
+   [
+    "Records made digital.",
+    "A folder per driver in a system you own, updated from the office or a phone."
+   ],
+   [
+    "The clocks run for you.",
+    "Annual records, queries and expirations on one list, chased before they lapse."
+   ],
+   [
+    "Fuel and toll reconciliation.",
+    "Card and transponder activity matched to GPS each month."
+   ]
+  ],
+  "story": "A warehousing group with two USDOT numbers lost the outside consultant who had run its safety program on paper. Over six weekly on-site days every driver file was read against Part 391 and summarized on one page, and the records are moving into a digital system the company owns.",
+  "links": [
+   [
+    "/services/dot-audit-digitization/",
+    "DOT audit and digitization"
+   ],
+   [
+    "/tools/dq-file-checker/",
+    "DQ file checker"
+   ],
+   [
+    "/services/toll-fuel-reconciliation/",
+    "Toll and fuel reconciliation"
+   ]
+  ],
+  "cta": "Ask for a free health check on a sample of driver files."
+ },
+ {
+  "slug": "agriculture-horticulture",
+  "name": "Agriculture, greenhouses & nurseries",
+  "title": "DOT, IFTA & Lease Support for Agricultural Fleets | ILC",
+  "description": "Seasonal fleets where IFTA, driver files and inspections slip between seasons. ILC keeps the DOT program, fuel tax and lease billing in order all year.",
+  "card": "Seasonal fleets where IFTA, driver files and inspection records fall through the cracks between seasons.",
+  "h1": "DOT, fuel tax and lease support for agricultural fleets",
+  "lead": "Twelve weeks of the year the trucks never stop. The other forty, the files, filings and lease bills wait for someone to have time.",
+  "fleet": "Tractors and straight trucks that surge in season, a mix of year-round and seasonal drivers, deliveries into several states.",
+  "problems": [
+   "<strong>Seasonal drivers.</strong> Hired in a rush, with qualification files finished later or not at all.",
+   "<strong>Fuel tax across states.</strong> Miles in a dozen jurisdictions and receipts in a shoebox.",
+   "<strong>Hours of service.</strong> Agricultural exemptions understood in part, applied in full.",
+   "<strong>Lease bills in the off season.</strong> Fixed charges on trucks that sit."
+  ],
+  "what_we_do": [
+   [
+    "Digital driver files.",
+    "Existing paper scanned into a file per driver, then kept current."
+   ],
+   [
+    "A standing document drop.",
+    "One link where the office deposits new driver documents."
+   ],
+   [
+    "IFTA from telematics.",
+    "Quarterly returns built from GPS miles and fuel data."
+   ],
+   [
+    "Driver training.",
+    "Hours-of-service sessions in plain language, before the season starts."
+   ]
+  ],
+  "story": "A greenhouse fleet that delivers across the eastern states has ILC file its fuel tax each quarter. Before the spring rush its drivers sat through an hours-of-service session in plain language, and the next step is moving its paper driver files into a digital file for each driver.",
+  "links": [
+   [
+    "/services/dot-compliance/",
+    "DOT compliance"
+   ],
+   [
+    "/services/fuel-tax/",
+    "IFTA and fuel tax"
+   ],
+   [
+    "/services/safety-training/",
+    "Safety program and driver training"
+   ]
+  ],
+  "cta": "Get the off-season work off your desk before the next season starts."
+ }
+]

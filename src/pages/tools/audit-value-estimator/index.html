@@ -1,0 +1,78 @@
+<!--
+{
+ "title": "Lease Audit Value Estimator for Leased Fleets | ILC",
+ "description": "Enter your leased units, the average monthly lessor spend per unit and your own assumption of billing error. See what that share is worth per year.",
+ "crumb": "Audit value estimator",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["What error rate should I assume?", "Pick a number you would defend to your own controller, and then pick a lower one. We don't publish an average, because every figure we have belongs to a client. The purpose of the estimator is to show how quickly a small percentage becomes a large number across a fleet and a year."],
+  ["What counts as lessor spend?", "Everything on the lessor's statements for a unit in a month: fixed charge, mileage, rentals and substitutes, repairs billed back, fuel if you buy it from them, tolls, taxes and fees."],
+  ["How does this compare to what an audit costs?", "Ongoing review is a flat monthly retainer sized to invoice volume, quoted after the free audit so you can set it beside what the audit actually found, not beside an estimate."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Audit value estimator</h1>
+    <p class="lead">A rough answer to "is it worth looking?" Your units, your spend and an assumption you choose. The free audit replaces the assumption with a finding.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="estimate">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>Your fleet</legend>
+          <div class="field-row">
+            <div class="field"><label for="est-units">Leased units</label><input id="est-units" name="units" inputmode="numeric" placeholder="45"></div>
+            <div class="field"><label for="est-spend">Lessor spend per unit per month</label><div class="affix"><span>$</span><input id="est-spend" name="spend" inputmode="decimal" placeholder="4200"></div></div>
+          </div>
+          <div class="field"><label for="est-months">Months left on the leases <span class="opt">(optional)</span></label><input id="est-months" name="months" inputmode="numeric" placeholder="36"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Your assumption</legend>
+          <div class="field"><label for="est-pct">Share of that spend billed in error: <strong id="est-pct-out">2.0%</strong></label>
+            <input id="est-pct" name="pct" type="range" min="0.5" max="8" step="0.5" value="2" style="padding:0;border:0;accent-color:var(--brand)">
+            <p class="hint">Slide it. This is your guess, not our claim.</p>
+          </div>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>Where billing errors come from</h2>
+      <p class="lead">Not bad faith. Volume, and systems that don't talk to each other.</p>
+    </div>
+    <div class="prose">
+      <ul>
+        <li><strong>Rates.</strong> A fixed charge keyed a few dollars high, or a CPI increase applied before the lease allows it.</li>
+        <li><strong>Units.</strong> A truck billed at two locations after a swap, or still billing after it was turned in.</li>
+        <li><strong>Substitutes and rentals.</strong> A sub billed as a rental; two rentals overlapping for the same need.</li>
+        <li><strong>Repairs.</strong> Wear billed as damage; scheduled service billed as a repair.</li>
+        <li><strong>Fees.</strong> Charges that no schedule mentions, repeated every period.</li>
+        <li><strong>Miles.</strong> Hubometer readings that drift from what the truck actually ran.</li>
+      </ul>
+      <p>Each is small. They repeat every week or month for the life of the lease, which is why the annual figure surprises people. See them line by line in the <a href="/tools/lessor-charge-decoder/">charge decoder</a>.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Trade the estimate for a finding.|Three months of invoices and your schedules. Written findings in about two weeks, at no cost and with no obligation.|Get the free audit|/free-invoice-audit/|How the audit works|/services/invoice-auditing/}}

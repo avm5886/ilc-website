@@ -1,0 +1,107 @@
+<!--
+{
+ "title": "Fleet Hubs & Reporting: One Page for the Whole Fleet | ILC",
+ "description": "A fleet hub puts every unit, its lease terms, costs, repair history and cost per mile on one page, built from your invoices, telematics and fuel data.",
+ "crumb": "Fleet hubs & reporting",
+ "body_class": "page-service page-services",
+ "service": {"name": "Fleet hubs and reporting", "serviceType": "Fleet reporting and analytics"},
+ "faq": [
+  ["Is this another software subscription?", "No. A hub is a page built for your fleet from data you already have. There is no per-seat licence from us. You pay for the build and, if you want it kept current, a monthly fee for the refresh and the review."],
+  ["Where does the data come from?", "Lessor invoices and statements, lease schedules, telematics, fuel card and toll reports, repair orders, and your driver roster. Some units have fewer sources than others; the hub shows which, so you know how far to trust each number."],
+  ["How current is it?", "As current as its slowest source. Invoices arrive weekly or monthly, telematics daily. Each figure carries the date it was read."],
+  ["Can our managers use it on a phone?", "Yes. Hubs are laid out for a phone first, because that is where a fleet manager reads them."],
+  ["Who can see it?", "Whoever you decide. A location manager can see one location; a controller can see all of them. Driver identifiers are never shown."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Fleet hubs and reporting</h1>
+    <p class="lead">What does unit 2745 cost to run, and when does its lease end? If answering takes three logins and a spreadsheet, you need a hub: one page with every unit, its costs, its repair history and its cost per mile.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="mock" aria-label="Illustration of a fleet hub with example data">
+      <div class="bar">Fleet hub &middot; all units <span>Example data</span></div>
+      <div class="tiles">
+        <div class="tile"><b>45</b><span>units, 2 lessors, 3 yards</span></div>
+        <div class="tile"><b>$1.42</b><span>cost per mile, last 90 days</span></div>
+        <div class="tile"><b>6</b><span>inside 90 days of lease end</span></div>
+        <div class="tile"><b>3</b><span>units above fleet repair average</span></div>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Unit</th><th>Lessor</th><th>Yard</th><th>Lease end</th><th class="n">Fixed / mo</th><th class="n">Miles / mo</th><th class="n">Cost / mile</th><th>Repairs, 12 mo</th><th>Rate source</th><th>Photo record</th></tr></thead>
+          <tbody>
+            <tr><td>2731</td><td>Ryder</td><td>North</td><td>Feb 2027</td><td class="n">3,410</td><td class="n">4,812</td><td class="n">$1.38</td><td><span class="spark" style="width:28px"></span></td><td>Schedule</td><td><span class="pill ok">Current</span></td></tr>
+            <tr><td>2745</td><td>Ryder</td><td>North</td><td>Jan 2027</td><td class="n">3,288</td><td class="n">5,120</td><td class="n">$1.61</td><td><span class="spark hot" style="width:74px"></span></td><td>Schedule</td><td><span class="pill soon">45 days old</span></td></tr>
+            <tr><td>4410</td><td>Penske</td><td>Port</td><td>Aug 2028</td><td class="n">3,105</td><td class="n">3,960</td><td class="n">$1.29</td><td><span class="spark" style="width:18px"></span></td><td>Schedule + CPI</td><td><span class="pill ok">Current</span></td></tr>
+            <tr><td>4417</td><td>Penske</td><td>Port</td><td>Aug 2028</td><td class="n">3,105</td><td class="n">4,305</td><td class="n">$1.33</td><td><span class="spark" style="width:36px"></span></td><td>Schedule + CPI</td><td><span class="pill flag">None</span></td></tr>
+            <tr><td>R-118</td><td>Ryder</td><td>Rail</td><td>Rental</td><td class="n">2,960</td><td class="n">2,210</td><td class="n">$1.97</td><td><span class="spark" style="width:10px"></span></td><td>Assumed from billing</td><td><span class="pill soon">Pickup only</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mock-foot">An illustration. A real hub is built from your own documents and shows the source of every figure.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <aside class="sticky">
+      <h2 style="font-size:var(--fs-4)">Who it's for</h2>
+      <p>Fleet managers and controllers who make replacement, routing and budget decisions from memory because the data lives in five places.</p>
+      <h2 style="font-size:var(--fs-4)">What you get</h2>
+      <ul class="checks compact">
+        <li>Every unit on one page</li>
+        <li>Cost per mile by unit and by month</li>
+        <li>Repair history per truck</li>
+        <li>Lease end dates and turn-in status</li>
+        <li>The source behind every number</li>
+      </ul>
+      <p><a class="btn btn-primary" href="/request/#automation-consult">Ask about a hub</a></p>
+    </aside>
+    <div class="prose">
+      <h2 style="margin-top:0">Four hubs we build</h2>
+      <h3>The fleet hub</h3>
+      <p>Every unit with its lessor, location, lease dates, fixed and mileage rates, miles, cost per mile and repair history. Where a unit has no contract on file, its rate is worked out from several months of consistent billing and marked as assumed, so an anomaly stands out instead of hiding.</p>
+      <h3>The invoice hub</h3>
+      <p>Rates and coverage for each unit beside the invoices billed against it, with a desk for disputes: what was questioned, what the lessor said, what was credited. This is the view our own reviewers work from.</p>
+      <h3>The DOT hub</h3>
+      <p>Every driver, by company and location, on the same card: what the regulations require, what is on file, what is due next. Your own extra requirements sit in a second section, so the federal list stays clean.</p>
+      <h3>The maintenance and parts hub</h3>
+      <p>For fleets that own equipment or pay for repairs outside a lease: every repair by unit, vendor and component, repeat repairs flagged, and spend against miles.</p>
+
+      <h2>What a hub is for</h2>
+      <ul>
+        <li><strong>Decisions.</strong> Which trucks to replace first, which to move to the high-mile routes, whether a spare is worth its fixed charge.</li>
+        <li><strong>Negotiation.</strong> A renewal conversation that starts from your repair history and your real miles.</li>
+        <li><strong>Reviews.</strong> A monthly meeting that reads one page instead of assembling one.</li>
+        <li><strong>Training.</strong> A new coordinator learns the fleet from the hub in a week, not from the person who is leaving.</li>
+      </ul>
+
+      <h2>How it gets built</h2>
+      <ol>
+        <li><strong>Inventory.</strong> We list every source you have for each unit and each driver, and what is missing.</li>
+        <li><strong>First version.</strong> Built from documents already in hand, usually alongside an invoice audit.</li>
+        <li><strong>Rules.</strong> You tell us how you want rates, locations and exceptions treated; the rules are written down on the page.</li>
+        <li><strong>Refresh.</strong> Weekly or monthly, with a note of what changed.</li>
+      </ol>
+
+      <h2>Questions fleets ask</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>Related</h2></div>
+    {{related|/tools/cost-per-mile/|/services/fleet-cost-analysis/|/services/fleet-automation/}}
+  </div>
+</section>
+
+{{cta|See your own fleet on one page.|A hub usually starts from the documents gathered for a free invoice audit. Send three months of invoices and your schedules.|Get the free audit|/free-invoice-audit/|Ask about a hub|/request/#automation-consult}}

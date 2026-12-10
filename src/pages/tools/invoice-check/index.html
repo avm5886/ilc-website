@@ -1,0 +1,84 @@
+<!--
+{
+ "title": "Lease Invoice Self-Check for Ryder & Penske Bills | ILC",
+ "description": "Type in a truck lease statement unit by unit. The fixed charge is checked against your schedule, the mileage math is redone and extra charges are flagged.",
+ "crumb": "Lease invoice self-check",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["Where do I find the schedule rate?", "On the signed schedule for that unit, sometimes called Schedule A. It shows the fixed charge and the per-mile rate agreed when the truck went into service. If the rate has been adjusted since, the adjustment letter shows the new figure and the date it took effect."],
+  ["How big a mileage difference matters?", "The tool flags billed miles more than three percent above your GPS miles. Hubometers and GPS never agree exactly, but a steady gap in one direction, on one unit, is worth a question to the lessor."],
+  ["An extra charge is flagged. Does that mean it's wrong?", "No. It means a full-service lease often covers that kind of charge, or that it depends on your schedule. The flag tells you what to check and which document to ask for."],
+  ["Can you just do this for me?", "Yes. That is the free invoice audit: three months of invoices and your schedules, checked line by line, with written findings in about two weeks."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Lease invoice self-check</h1>
+    <p class="lead">Take one lessor statement and your lease schedules. Type in a unit or two and the tool checks the fixed charge, redoes the mileage math, compares billed miles to your GPS and flags the extra lines worth a question.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="invoice">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>The statement</legend>
+          <div class="field"><label id="iv-period-l">This statement covers</label>
+            <div class="seg" role="radiogroup" aria-labelledby="iv-period-l">
+              <label><input type="radio" name="period" value="month" id="iv-period-m" checked><span>A month</span></label>
+              <label><input type="radio" name="period" value="week" id="iv-period-w"><span>A week</span></label>
+            </div>
+          </div>
+          <p style="margin-top:0.9rem"><button class="btn btn-quiet btn-small" type="button" data-example>Load an example</button></p>
+        </fieldset>
+        <fieldset>
+          <legend>Units</legend>
+          <div data-repeat="units"></div>
+          <p style="margin-top:0.9rem"><button class="btn btn-quiet btn-small" type="button" data-add-unit>Add a unit</button></p>
+        </fieldset>
+        <fieldset>
+          <legend>Extra charges on the statement</legend>
+          <p class="note">Anything beyond the fixed charge and mileage: a sub, a repair, a fee, a toll.</p>
+          <div data-repeat="extras"></div>
+          <p style="margin-top:0.9rem"><button class="btn btn-quiet btn-small" type="button" data-add-extra>Add a charge</button></p>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="charge-data">{{data|charges.json}}</script>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>What gets checked</h2>
+      <p class="lead">Four checks per unit. The same four an auditor starts with.</p>
+    </div>
+    <div class="prose">
+      <ol>
+        <li><strong>Fixed charge against the schedule.</strong> The billed rate should equal the schedule rate, adjusted only as the lease allows.</li>
+        <li><strong>Mileage arithmetic.</strong> Miles times the per-mile rate should equal the mileage charge, to the cent.</li>
+        <li><strong>Billed miles against your own.</strong> The lessor reads a hubometer. Your telematics is an independent count.</li>
+        <li><strong>Extra charges against the lease.</strong> Each one is either covered, yours, or dependent on your schedule. The <a href="/tools/lessor-charge-decoder/">charge decoder</a> explains all of them.</li>
+      </ol>
+      <p>What a self-check cannot do is read your schedules for you, find the invoice that was billed twice two months apart, or notice a fee on a truck you returned in the spring. Those come from reviewing every invoice against every document, which is the work described in <a href="/services/invoice-auditing/">invoice auditing and credit recovery</a>.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Three months of invoices tell the real story.|Send them with your schedules. Written findings in about two weeks, at no cost.|Get the free audit|/free-invoice-audit/|Read: the seven lines worth checking|/insights/full-service-lease-invoice-explained/}}

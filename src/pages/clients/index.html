@@ -1,0 +1,120 @@
+<!--
+{
+ "title": "Client Desk | ILC",
+ "description": "For current ILC clients: send an invoice question, request a report, report a new driver or a unit change, drop documents, and preview the client portal.",
+ "crumb": "Client desk",
+ "robots": "noindex, follow",
+ "body_class": "page-page",
+ "section": "clients"
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>The client desk</h1>
+    <p class="lead">Already working with ILC? Send it here and it gets a reference number and an owner. Your direct line to your consultant hasn't changed; this is for anything you want tracked.</p>
+  </div>
+</section>
+
+<section class="section" id="requests">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Send a request</h2>
+      <p class="lead">Choose the one that fits.</p>
+    </div>
+    <div class="request-grid">
+      <div class="request">
+        <h3>An invoice question or dispute</h3>
+        <p>An invoice that looks wrong, a charge you don't recognize, or a dispute you'd like us to open. Include the invoice number and unit if you have them.</p>
+        <a class="btn btn-primary" href="/request/#client-invoice">Send an invoice question</a>
+      </div>
+      <div class="request">
+        <h3>A report or document</h3>
+        <p>Your monthly summary, a statement of account, the credit register, IFTA backup for an auditor, or a copy of a lease schedule.</p>
+        <a class="btn btn-primary" href="/request/#client-report">Request a report</a>
+      </div>
+      <div class="request">
+        <h3>A new driver or a driver change</h3>
+        <p>Hiring, a termination, or a change in what someone drives. For a new hire we send the intake link that pre-fills the qualification packet in your company's name.</p>
+        <a class="btn btn-primary" href="/request/#client-new-driver">Report a driver change</a>
+      </div>
+      <div class="request">
+        <h3>A unit change</h3>
+        <p>A truck swapped between locations, a unit added or turned in, a rental starting or going back. One line from you keeps the next invoice checked against the right truck.</p>
+        <a class="btn btn-primary" href="/request/#client-unit-change">Report a unit change</a>
+      </div>
+      <div class="request">
+        <h3>An inspection, violation or letter</h3>
+        <p>A roadside inspection report, a citation, an accident, or a letter from FMCSA, a state or your insurer. If a truck or driver is out of service right now, call as well.</p>
+        <a class="btn btn-primary" href="/request/#client-incident">Report it</a>
+      </div>
+      <div class="request">
+        <h3>Documents to file</h3>
+        <p>Medical cards, receipts, signed schedules, turn-in paperwork. Use your company's upload link; if you can't find it, ask and we'll send a fresh one.</p>
+        <a class="btn btn-primary" href="/request/#client-documents">Send documents</a>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:1.5rem">If you're set up with a shared approval sheet for invoices, keep using it. It's the fastest path and we see every change.</p>
+  </div>
+</section>
+
+<section class="section section-tint" id="how">
+  <div class="wrap grid-2">
+    <div>
+      <h2>Where your request goes</h2>
+      <div class="mock" aria-label="Illustration of the front desk board with example requests">
+        <div class="bar">Front desk <span>Example data</span></div>
+        <div class="req-card"><span><b>ILC-261210-7Q3F</b> &middot; Invoice question</span><span class="pill open">Assigned</span><small>Unit 2745 &middot; sub vehicle billed while in shop</small></div>
+        <div class="req-card"><span><b>ILC-261209-M2KD</b> &middot; New driver</span><span class="pill waiting">Waiting on client</span><small>Intake link sent &middot; packet not yet returned</small></div>
+        <div class="req-card"><span><b>ILC-261208-HT4B</b> &middot; Report</span><span class="pill credited">Done</span><small>Credit register, third quarter</small></div>
+        <p class="mock-foot">Every request is one line on one board, with an owner and a date.</p>
+      </div>
+    </div>
+    <div>
+      <h2>Why a desk and not an email</h2>
+      <ul class="checks">
+        <li><strong>Nothing depends on one inbox.</strong> If your consultant is on site with another fleet, the request is still seen.</li>
+        <li><strong>You have a number to quote.</strong> "Where are we on ILC-261210-7Q3F?" gets a faster answer than "that thing I sent last week."</li>
+        <li><strong>It shows up in your monthly summary.</strong> What you asked for, when, and what happened.</li>
+        <li><strong>Sensitive documents stay out of email.</strong> Uploads go to a private folder for your company.</li>
+      </ul>
+      <p class="small muted">{{#phone}}Urgent? Call <a href="{{tel}}">{{phone}}</a>.{{/phone}}{{^phone}}Urgent? Call your consultant directly.{{/phone}} A driver or truck placed out of service is always a phone call.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="portal">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>The ILC client portal</h2>
+      <p class="lead">In development. One login for everything we do for you.</p>
+      <ul class="checks compact">
+        <li>Every invoice we've reviewed, with its Pay / Hold / Dispute status</li>
+        <li>Open disputes, what the lessor said last, and what happens next</li>
+        <li>Credits recovered this month and year to date</li>
+        <li>Driver file status, expirations and what's being chased</li>
+        <li>Fleet Record coverage: which units have a current condition record</li>
+        <li>Your documents: schedules, summaries, filings, in one place</li>
+      </ul>
+      <p>Client logins open to fleet managers when it's ready; we'll invite you. If you'd like to be among the first, say so.</p>
+      <p><a class="btn btn-primary" href="/request/#client-portal">Request early access</a></p>
+    </div>
+    <div class="portal-preview" aria-label="Preview of the client portal layout with example data">
+      <div class="bar">Your fleet <span>Example data</span></div>
+      <div class="tiles">
+        <div class="tile"><b>38</b><span>invoices reviewed this month</span></div>
+        <div class="tile"><b>5</b><span>open disputes</span></div>
+        <div class="tile"><b>$12,407</b><span>credits recovered year to date</span></div>
+      </div>
+      <table>
+        <thead><tr><th>Invoice</th><th>Unit</th><th>Issue</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>0034118826</td><td>2731</td><td>Fixed charge above schedule</td><td><span class="pill credited">Credited</span></td></tr>
+          <tr><td>0034125510</td><td>2745</td><td>Sub vehicle, unit in shop</td><td><span class="pill open">Open</span></td></tr>
+          <tr><td>XF40219</td><td>2760</td><td>Toll on turned-in unit</td><td><span class="pill waiting">Lessor replied</span></td></tr>
+          <tr><td>0034131077</td><td>2752</td><td>Environmental fee</td><td><span class="pill open">Open</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

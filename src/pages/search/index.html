@@ -1,0 +1,27 @@
+<!--
+{
+ "title": "Search | Independent Lease Consultants",
+ "description": "Search the Independent Lease Consultants website: services, free tools, articles, checklists and the fleet lease glossary.",
+ "crumb": "Search",
+ "robots": "noindex, follow",
+ "body_class": "page-utility",
+ "scripts": ["search"]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Search this site</h1>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap prose">
+    <form class="search-box" role="search">
+      <label class="visually-hidden" for="search-q">Search</label>
+      <input type="search" id="search-q" placeholder="Try: substitute, CPI, turn-in, medical card, IFTA" autocomplete="off">
+      <button class="btn btn-primary" type="submit">Search</button>
+    </form>
+    <p class="note" id="search-note" aria-live="polite">Type two or more letters.</p>
+    <ul class="search-results" id="search-results"></ul>
+  </div>
+</section>

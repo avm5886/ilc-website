@@ -1,0 +1,113 @@
+<!--
+{
+ "title": "Truck Lease Quote Comparison Calculator | ILC",
+ "description": "Compare two full-service truck lease quotes over the term at your own mileage. Total cost, cost per mile and the annual miles where the cheaper quote flips.",
+ "crumb": "Lease quote comparison",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["Why does the cheaper quote change with mileage?", "A lease quote has a fixed part and a per-mile part. A lessor can win on the fixed charge and lose it back on the mileage rate. Below the break-even mileage one quote is cheaper; above it, the other is. Use the miles your trucks actually run, not the estimate printed on the quote."],
+  ["What CPI assumption should I use?", "Use your own view of the next few years, and run it twice. The point is to see how each quote's adjustment terms behave: a quote that adjusts the whole rate each year grows faster than one that adjusts half of it or carries a cap."],
+  ["What does the comparison leave out?", "Everything that is not a rate: what maintenance covers, how substitute vehicles are handled, the specification of the truck, turn-in conditions, early termination and insurance requirements. Those terms often matter more than the difference in rate."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Lease quote comparison</h1>
+    <p class="lead">Two quotes for the same truck never line up on the page. Enter each one's fixed charge and mileage rate, your real annual miles and the term, and see the cost over the life of the lease.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="quotes">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>The truck and the term</legend>
+          <div class="field-row three">
+            <div class="field"><label for="q-term">Term</label><div class="affix"><input id="q-term" name="term" inputmode="numeric" value="72"><span>months</span></div></div>
+            <div class="field"><label for="q-miles">Miles per unit per year</label><input id="q-miles" name="annualMiles" inputmode="numeric" value="30000"></div>
+            <div class="field"><label for="q-cpi">CPI assumption per year</label><div class="affix"><input id="q-cpi" name="cpi" inputmode="decimal" value="3"><span>%</span></div></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Quote A</legend>
+          <div class="field-row">
+            <div class="field"><label for="qa-name">Name</label><input id="qa-name" name="qa_name" value="Quote A"></div>
+            <div class="field"><label id="qa-period-l">Fixed charge is</label>
+              <div class="seg" role="radiogroup" aria-labelledby="qa-period-l">
+                <label><input type="radio" name="qa_period" value="week" id="qa-period-w" checked><span>Weekly</span></label>
+                <label><input type="radio" name="qa_period" value="month" id="qa-period-m"><span>Monthly</span></label>
+              </div>
+            </div>
+          </div>
+          <div class="field-row three">
+            <div class="field"><label for="qa-fixed">Fixed charge</label><div class="affix"><span>$</span><input id="qa-fixed" name="qa_fixed" inputmode="decimal" placeholder="612.00"></div></div>
+            <div class="field"><label for="qa-mile">Rate per mile</label><div class="affix"><span>$</span><input id="qa-mile" name="qa_mile" inputmode="decimal" placeholder="0.0950"></div></div>
+            <div class="field"><label for="qa-once">One-time charges</label><div class="affix"><span>$</span><input id="qa-once" name="qa_once" inputmode="decimal" placeholder="0"></div></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="qa-share">Share of fixed charge that adjusts with CPI</label><div class="affix"><input id="qa-share" name="qa_share" inputmode="decimal" value="100"><span>%</span></div></div>
+            <div class="field"><label for="qa-cap">Annual cap <span class="opt">(if any)</span></label><div class="affix"><input id="qa-cap" name="qa_cap" inputmode="decimal" placeholder="none"><span>%</span></div></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Quote B</legend>
+          <div class="field-row">
+            <div class="field"><label for="qb-name">Name</label><input id="qb-name" name="qb_name" value="Quote B"></div>
+            <div class="field"><label id="qb-period-l">Fixed charge is</label>
+              <div class="seg" role="radiogroup" aria-labelledby="qb-period-l">
+                <label><input type="radio" name="qb_period" value="week" id="qb-period-w" checked><span>Weekly</span></label>
+                <label><input type="radio" name="qb_period" value="month" id="qb-period-m"><span>Monthly</span></label>
+              </div>
+            </div>
+          </div>
+          <div class="field-row three">
+            <div class="field"><label for="qb-fixed">Fixed charge</label><div class="affix"><span>$</span><input id="qb-fixed" name="qb_fixed" inputmode="decimal" placeholder="585.00"></div></div>
+            <div class="field"><label for="qb-mile">Rate per mile</label><div class="affix"><span>$</span><input id="qb-mile" name="qb_mile" inputmode="decimal" placeholder="0.1180"></div></div>
+            <div class="field"><label for="qb-once">One-time charges</label><div class="affix"><span>$</span><input id="qb-once" name="qb_once" inputmode="decimal" placeholder="0"></div></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="qb-share">Share of fixed charge that adjusts with CPI</label><div class="affix"><input id="qb-share" name="qb_share" inputmode="decimal" value="100"><span>%</span></div></div>
+            <div class="field"><label for="qb-cap">Annual cap <span class="opt">(if any)</span></label><div class="affix"><input id="qb-cap" name="qb_cap" inputmode="decimal" placeholder="none"><span>%</span></div></div>
+          </div>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>Reading the result</h2>
+      <p class="lead">The total is the headline. The break-even mileage is the lesson.</p>
+    </div>
+    <div class="prose">
+      <p>Each quote is costed month by month: the fixed charge, plus your miles at the per-mile rate, raised once a year by your CPI assumption according to that quote's adjustment terms. The chart shows year-one cost as annual miles rise. Where the lines cross is the mileage at which the cheaper quote changes.</p>
+      <p>If your trucks run close to that mileage, the two quotes are effectively the same price and the decision belongs to the other terms. If they run well to one side of it, the rate difference is real money over a six-year term, per unit.</p>
+      <h3>Before you sign either one</h3>
+      <ul>
+        <li>Ask both lessors to quote the same specification, term and annual miles.</li>
+        <li>Get the CPI clause in writing: index, base month, share adjusted, cap.</li>
+        <li>Read the substitute vehicle and maintenance language side by side.</li>
+        <li>Ask what turn-in condition is expected and how it will be judged.</li>
+      </ul>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Have someone who used to write these read yours.|A lease quote review covers the rate and every term behind it, with the questions to send back to the lessor.|Send a quote for review|/request/#lease-quote-review|How we negotiate|/services/lease-negotiation/}}

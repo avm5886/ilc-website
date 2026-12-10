@@ -1,0 +1,303 @@
+{
+  "name": "Independent Lease Consultants",
+  "legal_name": "Independent Lease Consultants, Inc.",
+  "short": "ILC",
+  "url": "https://www.independentleaseconsultants.com",
+  "tagline": "Fleet lease audits, lease negotiation, DOT compliance and fleet systems for fleets that lease from Ryder and Penske.",
+  "founded": "2011",
+  "phone_display": "",
+  "phone_e164": "",
+  "email": "contact@independentleaseconsultants.com",
+  "locality": "Gouldsboro",
+  "region": "PA",
+  "region_name": "Pennsylvania",
+  "postal": "18424",
+  "hours": "Monday to Friday, 8:00 AM to 5:00 PM Eastern",
+  "reply_promise": "",
+  "social": {
+    "linkedin": "",
+    "facebook": "",
+    "google_business": ""
+  },
+  "config": {
+    "formEndpoint": "https://hooks.zapier.com/hooks/catch/21135775/CnNnn7DM5qVrQ5WQw/",
+    "endpointNoCors": true,
+    "uploadLinks": {
+      "default": "",
+      "audit": "",
+      "dot": "",
+      "client": ""
+    },
+    "bookingUrl": "",
+    "analytics": {
+      "cloudflareToken": "",
+      "plausibleDomain": ""
+    },
+    "typicalErrorPct": null
+  },
+  "services": [
+    {
+      "url": "/services/invoice-auditing/",
+      "label": "Invoice auditing & credit recovery",
+      "group": "lease",
+      "flagship": true,
+      "icon": "<path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M15 3v4h4\"/><path d=\"M9 11h6M9 15h4\"/><circle cx=\"16.5\" cy=\"17.5\" r=\"2.5\"/><path d=\"M18.3 19.3 20 21\"/>",
+      "blurb": "Every Ryder and Penske invoice checked against your lease before it's paid. Disputes written with evidence, credits tracked to the memo."
+    },
+    {
+      "url": "/services/lease-negotiation/",
+      "label": "Lease negotiation",
+      "group": "lease",
+      "icon": "<path d=\"M4 6h16M4 12h10M4 18h7\"/><path d=\"M15 17l2.5 2.5L22 15\"/>",
+      "blurb": "Renewals, replacement awards, add-units, CPI escalators and turn-in terms, negotiated by people who spent decades on the lessor's side of the table."
+    },
+    {
+      "url": "/services/fleet-cost-analysis/",
+      "label": "Fleet cost analysis",
+      "group": "lease",
+      "icon": "<path d=\"M4 20h16\"/><path d=\"M6 17v-5M11 17V8M16 17v-7\"/><path d=\"m5 8 5-4 4 3 6-4\"/>",
+      "blurb": "Replace or extend, one lessor against another, lease or own. Modeled on your own invoices, miles and repair history, with the assumptions shown."
+    },
+    {
+      "url": "/services/turn-in-and-rentals/",
+      "label": "Turn-in, rental & damage support",
+      "group": "lease",
+      "icon": "<path d=\"M3 7h10v9H3zM13 10h4l3 3v3h-7z\"/><circle cx=\"7\" cy=\"17.5\" r=\"1.8\"/><circle cx=\"16.5\" cy=\"17.5\" r=\"1.8\"/>",
+      "blurb": "Turn-in planning by lease end date, damage and rental bills disputed with evidence, and substitute units sourced when a truck is down."
+    },
+    {
+      "url": "/services/dot-compliance/",
+      "label": "DOT compliance & driver files",
+      "group": "safety",
+      "icon": "<path d=\"M12 3 4 6v6c0 4.5 3.3 7.6 8 9 4.7-1.4 8-4.5 8-9V6z\"/><path d=\"m9 12 2 2 4-4\"/>",
+      "blurb": "Driver qualification files, MVRs, Clearinghouse queries and medical certification kept current, in digital files that open in seconds when the auditor asks."
+    },
+    {
+      "url": "/services/dot-audit-digitization/",
+      "label": "DOT audit & digitization",
+      "group": "safety",
+      "icon": "<rect x=\"5\" y=\"4\" width=\"14\" height=\"17\" rx=\"2\"/><path d=\"M9 4V3h6v1M9 12l2 2 4-4M9 17h6\"/>",
+      "blurb": "A fixed-scope project: every driver file audited against Part 391 on site, a summary per driver, and the whole program moved into a digital system you own."
+    },
+    {
+      "url": "/services/fuel-tax/",
+      "label": "IFTA & fuel tax filing",
+      "group": "safety",
+      "icon": "<path d=\"M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16\"/><path d=\"M3 21h14\"/><path d=\"M15 9h2.5a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-2.5-2.5\"/><path d=\"M8 7h4v4H8z\"/>",
+      "blurb": "Quarterly IFTA and state highway-use returns built from telematics mileage and fuel data, filed on time, with the records to back them up."
+    },
+    {
+      "url": "/services/safety-training/",
+      "label": "Safety program & driver training",
+      "group": "safety",
+      "icon": "<path d=\"M12 4 3 8l9 4 9-4z\"/><path d=\"M7 10.5V15c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5\"/><path d=\"M21 8v5\"/>",
+      "blurb": "Hours-of-service and inspection training for drivers, roadside inspection follow-up, and a monthly safety report your insurer can read."
+    },
+    {
+      "url": "/services/fleet-record-program/",
+      "label": "QR Fleet Record Program",
+      "group": "systems",
+      "icon": "<path d=\"M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z\"/><path d=\"M14 14h2v2h-2zM18 14h2v2h-2zM16 18h2v2h-2zM20 18v2h-1\"/>",
+      "blurb": "One QR code per truck. Drivers scan, answer a short form and take photos. A dated condition record for every unit, so turn-in claims meet evidence."
+    },
+    {
+      "url": "/services/fleet-automation/",
+      "label": "Fleet office automation",
+      "group": "systems",
+      "icon": "<path d=\"M4 5h6v5H4zM14 14h6v5h-6z\"/><path d=\"M10 7.5h4a3 3 0 0 1 3 3V14\"/><path d=\"m14.5 11.5 2.5 2.5 2.5-2.5\"/>",
+      "blurb": "Invoice intake, approval routing, driver intake forms, swap workflows and scheduled reports, built on the software you already pay for."
+    },
+    {
+      "url": "/services/fleet-hubs/",
+      "label": "Fleet hubs & reporting",
+      "group": "systems",
+      "icon": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18M8 9v11\"/><path d=\"M11.5 13h6M11.5 16.5h4\"/>",
+      "blurb": "One page for the whole fleet: every unit, what it costs, its repair history and cost per mile, drawn from invoices, telematics and fuel data."
+    },
+    {
+      "url": "/services/maintenance-cost-control/",
+      "label": "Maintenance & repair cost control",
+      "group": "systems",
+      "icon": "<path d=\"M14.5 5.5a4 4 0 0 0-5.3 5.3L3.5 16.5a1.8 1.8 0 0 0 2.5 2.5l5.7-5.7a4 4 0 0 0 5.3-5.3l-2.6 2.6-2-.5-.5-2z\"/>",
+      "blurb": "Repair approvals routed to the right person, every rebill screened for wear versus damage, and a repair history per unit that shows the pattern."
+    },
+    {
+      "url": "/services/toll-fuel-reconciliation/",
+      "label": "Toll, fuel card & GPS reconciliation",
+      "group": "systems",
+      "icon": "<path d=\"M4 8h13l-3-3\"/><path d=\"M20 16H7l3 3\"/><circle cx=\"12\" cy=\"12\" r=\"1.2\"/>",
+      "blurb": "Toll and fuel card transactions matched to where the truck actually was, so charges your trucks never made stop getting paid."
+    }
+  ],
+  "service_groups": [
+    {
+      "key": "lease",
+      "title": "Lease & billing"
+    },
+    {
+      "key": "safety",
+      "title": "Safety & compliance"
+    },
+    {
+      "key": "systems",
+      "title": "Systems & automation"
+    }
+  ],
+  "tools": [
+    {
+      "url": "/tools/cpi-rate-checker/",
+      "label": "CPI rate increase checker",
+      "tag": "Rates",
+      "blurb": "Enter your rate, the index and the cap. See the highest increase your lease allows and what the letter overbills."
+    },
+    {
+      "url": "/tools/invoice-check/",
+      "label": "Lease invoice self-check",
+      "tag": "Invoices",
+      "blurb": "Type in a statement unit by unit. Fixed charges, mileage math and extra charges get checked on the spot."
+    },
+    {
+      "url": "/tools/lease-quote-compare/",
+      "label": "Lease quote comparison",
+      "tag": "Rates",
+      "blurb": "Two quotes, one term, your miles. Total cost, cost per mile and the mileage where the cheaper quote flips."
+    },
+    {
+      "url": "/tools/cost-per-mile/",
+      "label": "Cost per mile calculator",
+      "tag": "Costs",
+      "blurb": "Fixed, mileage, fuel, repairs, tolls and insurance turned into one number per mile, with a second scenario to compare."
+    },
+    {
+      "url": "/tools/lessor-charge-decoder/",
+      "label": "Lessor charge decoder",
+      "tag": "Invoices",
+      "blurb": "Look up a line on your invoice. See whether a full-service lease usually covers it and what to ask for."
+    },
+    {
+      "url": "/tools/turn-in-planner/",
+      "label": "Lease turn-in planner",
+      "tag": "Turn-in",
+      "blurb": "Enter your lease end dates. Get a 90-day plan per unit and a count of trucks with no photo record."
+    },
+    {
+      "url": "/tools/dq-file-checker/",
+      "label": "DQ file checker",
+      "tag": "DOT",
+      "blurb": "Tick what's in a driver's file and enter three dates. Get the gaps, the rule behind each and what's due next."
+    },
+    {
+      "url": "/tools/fuel-tax-deadlines/",
+      "label": "Fuel tax & filing deadlines",
+      "tag": "Fuel tax",
+      "blurb": "Your next IFTA and state due dates, whether you need IFTA at all, and your MCS-150 update month."
+    },
+    {
+      "url": "/tools/fleet-scorecard/",
+      "label": "Fleet lease scorecard",
+      "tag": "Checkup",
+      "blurb": "Fifteen questions across billing, contract, turn-in, DOT and fuel tax. A score per area and what to fix first."
+    },
+    {
+      "url": "/tools/audit-value-estimator/",
+      "label": "Audit value estimator",
+      "tag": "Costs",
+      "blurb": "Your units, your spend, your assumption. A plain estimate of what billing errors could be costing each year."
+    }
+  ],
+  "nav": [
+    {
+      "label": "Services",
+      "href": "/services/",
+      "key": "services",
+      "mega": true
+    },
+    {
+      "label": "Free tools",
+      "href": "/tools/",
+      "key": "tools"
+    },
+    {
+      "label": "Who we serve",
+      "href": "/who-we-serve/",
+      "key": "who",
+      "menu": [
+        {
+          "href": "/who-we-serve/",
+          "label": "Fleets we work with"
+        },
+        {
+          "href": "/industries/",
+          "label": "Industries"
+        },
+        {
+          "href": "/lessors/ryder/",
+          "label": "Fleets leasing from Ryder"
+        },
+        {
+          "href": "/lessors/penske/",
+          "label": "Fleets leasing from Penske"
+        },
+        {
+          "href": "/lessors/",
+          "label": "Other lessors"
+        }
+      ]
+    },
+    {
+      "label": "Results",
+      "href": "/results/",
+      "key": "results"
+    },
+    {
+      "label": "Insights",
+      "href": "/insights/",
+      "key": "insights",
+      "menu": [
+        {
+          "href": "/insights/",
+          "label": "Articles"
+        },
+        {
+          "href": "/resources/",
+          "label": "Checklists"
+        },
+        {
+          "href": "/glossary/",
+          "label": "Fleet lease glossary"
+        },
+        {
+          "href": "/faq/",
+          "label": "Questions & answers"
+        }
+      ]
+    },
+    {
+      "label": "About",
+      "href": "/about/",
+      "key": "about",
+      "menu": [
+        {
+          "href": "/about/",
+          "label": "About ILC"
+        },
+        {
+          "href": "/how-it-works/",
+          "label": "How it works"
+        },
+        {
+          "href": "/how-we-charge/",
+          "label": "How we charge"
+        },
+        {
+          "href": "/data-security/",
+          "label": "How we handle your data"
+        },
+        {
+          "href": "/contact/",
+          "label": "Contact"
+        }
+      ]
+    }
+  ]
+}

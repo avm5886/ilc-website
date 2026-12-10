@@ -1,0 +1,111 @@
+<!--
+{
+ "title": "IFTA Due Dates & Fuel Tax Filing Checker | ILC",
+ "description": "See your next IFTA quarterly due dates, whether your trucks need IFTA at all, which state highway-use returns apply and when your MCS-150 update falls.",
+ "crumb": "Fuel tax & filing deadlines",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["When are IFTA returns due?", "The last day of the month after each quarter: April 30, July 31, October 31 and January 31. When that day falls on a weekend or a holiday, the return is due the next business day. A return is required every quarter the license is active, including a quarter with no miles."],
+  ["Which vehicles need IFTA?", "A qualified motor vehicle has two axles and a weight over 26,000 pounds, or three or more axles at any weight, or runs in a combination over 26,000 pounds. If you run qualified vehicles in two or more member jurisdictions, you need an IFTA license and decals from your base state."],
+  ["How long do I keep IFTA records?", "Four years from the due date of the return or the date it was filed, whichever is later. That means distance by jurisdiction for each vehicle and the fuel receipts behind every gallon claimed."],
+  ["How is the MCS-150 month decided?", "By your USDOT number. The last digit sets the month, with 1 meaning January through 9 for September and 0 for October. The next-to-last digit sets the year: odd numbers file in odd years, even numbers in even years."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Fuel tax and filing deadlines</h1>
+    <p class="lead">Answer four questions about your trucks. See whether IFTA applies, your next four due dates, the state returns that sit on top, and the month your USDOT registration update falls.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="fuel">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>Your heaviest truck</legend>
+          <div class="field-row">
+            <div class="field"><label for="ft-weight">Gross or combined weight</label><div class="affix"><input id="ft-weight" name="weight" inputmode="numeric" placeholder="33000"><span>lbs</span></div></div>
+            <div class="field"><label id="ft-axles-l">Axles on the power unit</label>
+              <div class="seg" role="radiogroup" aria-labelledby="ft-axles-l">
+                <label><input type="radio" name="axles" value="2" id="ft-axles-2" checked><span>Two</span></label>
+                <label><input type="radio" name="axles" value="3" id="ft-axles-3"><span>Three or more</span></label>
+              </div>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label id="ft-multi-l">Leaves its home state?</label>
+              <div class="seg" role="radiogroup" aria-labelledby="ft-multi-l">
+                <label><input type="radio" name="multi" value="yes" id="ft-multi-y" checked><span>Yes</span></label>
+                <label><input type="radio" name="multi" value="no" id="ft-multi-n"><span>No</span></label>
+              </div>
+            </div>
+            <div class="field"><label id="ft-tractor-l">Tractor-trailers in the fleet?</label>
+              <div class="seg" role="radiogroup" aria-labelledby="ft-tractor-l">
+                <label><input type="radio" name="tractor" value="yes" id="ft-tractor-y"><span>Yes</span></label>
+                <label><input type="radio" name="tractor" value="no" id="ft-tractor-n" checked><span>No</span></label>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>States with their own return</legend>
+          <p class="note">Tick the ones your trucks drive in.</p>
+          <div style="display:grid;gap:0.6rem">
+            <label class="check-row"><input type="checkbox" name="s_ny" id="ft-ny"><span>New York</span></label>
+            <label class="check-row"><input type="checkbox" name="s_ct" id="ft-ct"><span>Connecticut</span></label>
+            <label class="check-row"><input type="checkbox" name="s_ky" id="ft-ky"><span>Kentucky</span></label>
+            <label class="check-row"><input type="checkbox" name="s_nm" id="ft-nm"><span>New Mexico</span></label>
+            <label class="check-row"><input type="checkbox" name="s_or" id="ft-or"><span>Oregon</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Registration update</legend>
+          <div class="field"><label for="ft-usdot">USDOT number <span class="opt">(optional)</span></label><input id="ft-usdot" name="usdot" inputmode="numeric" placeholder="1234567"><p class="hint">Only the last two digits are used, to work out your MCS-150 month and year.</p></div>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>The calendar behind a fuel tax account</h2>
+      <p class="lead">Four returns a year, plus whatever your states add.</p>
+    </div>
+    <div class="prose">
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Filing</th><th>Who</th><th>When</th></tr></thead>
+          <tbody>
+            <tr><td>IFTA quarterly return</td><td>Qualified vehicles in two or more jurisdictions</td><td>April 30, July 31, October 31, January 31</td></tr>
+            <tr><td>IFTA license and decals</td><td>Every IFTA licensee</td><td>Renewed each calendar year</td></tr>
+            <tr><td>New York highway use tax</td><td>Trucks over 18,000 pounds on New York public highways</td><td>Usually quarterly, last day of the following month</td></tr>
+            <tr><td>Connecticut highway use fee</td><td>Heavy tractor-trailer combinations</td><td>Quarterly, last day of the following month</td></tr>
+            <tr><td>Kentucky, New Mexico, Oregon</td><td>Heavy vehicles by each state's weight threshold</td><td>Each on its own schedule</td></tr>
+            <tr><td>Unified Carrier Registration</td><td>Interstate carriers</td><td>Annual, for the coming calendar year</td></tr>
+            <tr><td>MCS-150 biennial update</td><td>Every USDOT number</td><td>Every two years, by the month your number sets</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The filing is the easy part. The return is only as good as the mileage behind it, and the mileage is only as good as the telematics data and the fuel receipts it is reconciled to. Read <a href="/insights/ifta-mileage-from-telematics/">IFTA mileage from telematics</a>.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Next quarter's return could be the last one you build yourself.|Tell us how many trucks, which states and what telematics you run. We quote a flat quarterly fee.|Hand off the filings|/request/#fuel-tax-handoff|How we file fuel tax|/services/fuel-tax/}}

@@ -1,0 +1,70 @@
+<!--
+{
+ "title": "Truck Lease Turn-In Planner & 90-Day Checklist | ILC",
+ "description": "Enter each unit's lease end date. Get a 90-day turn-in plan per truck and a count of units that would go back with no dated photo record behind them.",
+ "crumb": "Lease turn-in planner",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["When should turn-in preparation start?", "Ninety days before the lease end date at the latest, and the photo record much earlier. Ninety days leaves time for a pre-return inspection, a decision on each repair, and a replacement or rental to be in place."],
+  ["What counts as a dated photo record?", "A full set of photos of the unit taken on a known date: four sides, each corner, the interior, the tires, the cargo area and any existing damage up close. One set shows condition on one day. A set every month shows when damage appeared, which is what a dispute turns on."],
+  ["Can I repair damage myself before returning the truck?", "Often, and it is usually cheaper than the lessor's estimate. Check the lease first: some require repairs to be done at an approved shop. Photograph the repair when it is finished."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Lease turn-in planner</h1>
+    <p class="lead">The turn-in bill is decided months before the truck goes back. Enter your units and their lease end dates to see where each one stands and what to do this week.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="turnin">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>Units coming off lease</legend>
+          <p class="note">Lease end dates are on each schedule. If you only know the month, use the last day.</p>
+          <div data-repeat="units"></div>
+          <p style="margin-top:0.9rem"><button class="btn btn-quiet btn-small" type="button" data-add-unit>Add a unit</button> <button class="btn btn-quiet btn-small" type="button" data-example>Load an example</button></p>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>The ninety-day plan</h2>
+      <p class="lead">Four stages. Each has one job.</p>
+      <p><a class="btn btn-primary" href="/resources/turn-in-checklist/">Open the printable checklist</a></p>
+    </div>
+    <div class="prose">
+      <h3>More than 90 days out: build the record</h3>
+      <p>Photograph every unit every month. It takes a driver two minutes with a phone. When a damage charge arrives, the question is always when the damage happened, and only a dated photo answers it.</p>
+      <h3>61 to 90 days: inspect</h3>
+      <p>Ask the lessor in writing for a pre-return inspection. Walk each unit yourself first. List every dent, crack, missing part and worn tire, with a photo of each.</p>
+      <h3>31 to 60 days: decide</h3>
+      <p>For each item, repair it or accept the charge. Get tire tread measured against the minimum in your lease. Schedule decal removal if the lease makes it your job. Confirm the replacement truck's delivery date, or book the rental.</p>
+      <h3>The final 30 days: hand over</h3>
+      <p>Take a final photo set on the day. Remove toll transponders, the ELD, fuel cards and your own equipment. Note fuel and fluid levels. Get a signed receipt showing the date, the mileage and who accepted the truck.</p>
+      <p>Then watch the invoices. Fixed charges should stop on the return date, and tolls on that plate after it are not yours.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Trucks going back this quarter?|We plan the turn-in by lease end date, put a photo record on every unit and answer the damage bill with evidence.|Plan a turn-in with ILC|/request/#turn-in-bill-review|See the QR Fleet Record Program|/services/fleet-record-program/}}

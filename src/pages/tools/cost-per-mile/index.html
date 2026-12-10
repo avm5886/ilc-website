@@ -1,0 +1,93 @@
+<!--
+{
+ "title": "Truck Cost Per Mile Calculator for Leased Fleets | ILC",
+ "description": "Turn lease charges, mileage, fuel, repairs, tolls and insurance into one cost per mile, by category, and compare a second truck or scenario side by side.",
+ "crumb": "Cost per mile calculator",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["What period should I use?", "A month is the easiest because the lease statement is monthly. A quarter or a year smooths out one-off repairs. Whatever you choose, use the same period for the costs and the miles."],
+  ["Should I include the driver?", "Include the driver when you are comparing your fleet to a carrier's rate or to outsourcing. Leave the driver out when you are comparing one truck to another, one lessor to another, or leasing to owning. The tool shows both."],
+  ["What is a good cost per mile?", "There is no single figure. A straight truck making forty stops a day and a tractor running highway miles are different businesses. The useful comparison is between your own units, and between this year and last."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Cost per mile calculator</h1>
+    <p class="lead">One unit or the whole fleet, one period. Enter what it cost and how far it ran. Add a second scenario to compare a different truck, a different lessor or last year.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="cpm">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>Scenario A</legend>
+          <div class="field"><label for="cpm-a-miles">Miles in the period</label><input id="cpm-a-miles" name="a_miles" inputmode="numeric" placeholder="4812"></div>
+          <div class="field-row three">
+            <div class="field"><label for="cpm-a-fixed">Fixed lease charges</label><div class="affix"><span>$</span><input id="cpm-a-fixed" name="a_fixed" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-mileage">Mileage charges</label><div class="affix"><span>$</span><input id="cpm-a-mileage" name="a_mileage" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-fuel">Fuel</label><div class="affix"><span>$</span><input id="cpm-a-fuel" name="a_fuel" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-maint">Repairs, tires, damage</label><div class="affix"><span>$</span><input id="cpm-a-maint" name="a_maint" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-tolls">Tolls</label><div class="affix"><span>$</span><input id="cpm-a-tolls" name="a_tolls" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-ins">Insurance</label><div class="affix"><span>$</span><input id="cpm-a-ins" name="a_ins" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-lic">Licensing, permits, taxes</label><div class="affix"><span>$</span><input id="cpm-a-lic" name="a_lic" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-driver">Driver wages &amp; benefits</label><div class="affix"><span>$</span><input id="cpm-a-driver" name="a_driver" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-a-other">Other</label><div class="affix"><span>$</span><input id="cpm-a-other" name="a_other" inputmode="decimal"></div></div>
+          </div>
+          <label class="check-row" style="margin-top:1rem"><input type="checkbox" name="compare" id="cpm-compare"><span>Compare with a second scenario</span></label>
+        </fieldset>
+        <fieldset data-compare hidden>
+          <legend>Scenario B</legend>
+          <div class="field"><label for="cpm-b-miles">Miles in the period</label><input id="cpm-b-miles" name="b_miles" inputmode="numeric"></div>
+          <div class="field-row three">
+            <div class="field"><label for="cpm-b-fixed">Fixed lease charges</label><div class="affix"><span>$</span><input id="cpm-b-fixed" name="b_fixed" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-mileage">Mileage charges</label><div class="affix"><span>$</span><input id="cpm-b-mileage" name="b_mileage" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-fuel">Fuel</label><div class="affix"><span>$</span><input id="cpm-b-fuel" name="b_fuel" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-maint">Repairs, tires, damage</label><div class="affix"><span>$</span><input id="cpm-b-maint" name="b_maint" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-tolls">Tolls</label><div class="affix"><span>$</span><input id="cpm-b-tolls" name="b_tolls" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-ins">Insurance</label><div class="affix"><span>$</span><input id="cpm-b-ins" name="b_ins" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-lic">Licensing, permits, taxes</label><div class="affix"><span>$</span><input id="cpm-b-lic" name="b_lic" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-driver">Driver wages &amp; benefits</label><div class="affix"><span>$</span><input id="cpm-b-driver" name="b_driver" inputmode="decimal"></div></div>
+            <div class="field"><label for="cpm-b-other">Other</label><div class="affix"><span>$</span><input id="cpm-b-other" name="b_other" inputmode="decimal"></div></div>
+          </div>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>Why cost per mile is the number</h2>
+      <p class="lead">It is the only figure that lets two trucks be compared honestly.</p>
+    </div>
+    <div class="prose">
+      <p>A truck with a low lease rate and a bad repair history can cost more to run than a newer one with a higher rate. A unit that sits half the week carries its whole fixed charge on half the miles. Neither shows up on a statement total; both show up the moment cost is divided by miles.</p>
+      <h3>Three decisions it settles</h3>
+      <ul>
+        <li><strong>Replace or extend.</strong> When repairs outside the lease push an old unit's cost per mile above a new unit's quote, extension stops being cheap.</li>
+        <li><strong>Which units to move.</strong> High-mile routes belong on low per-mile rates.</li>
+        <li><strong>Whether the fleet is the right size.</strong> A unit with a third of the fleet's average miles is a spare you are paying full price for.</li>
+      </ul>
+      <p>We build this view for every unit in a fleet, month by month, in a <a href="/services/fleet-hubs/">fleet hub</a>, and use it in every <a href="/services/fleet-cost-analysis/">fleet cost analysis</a>.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Want it for every unit, every month?|We build cost per mile by unit from your invoices, telematics and fuel data, and keep it current.|Ask about a fleet cost analysis|/request/#cost-analysis|See fleet hubs|/services/fleet-hubs/}}

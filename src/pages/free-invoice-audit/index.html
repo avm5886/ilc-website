@@ -1,0 +1,166 @@
+<!--
+{
+ "title": "Free Fleet Lease Invoice Audit | Ryder & Penske | ILC",
+ "description": "Send three months of Ryder or Penske lease invoices and your schedules. In about two weeks you get written findings: what's wrong, what it's worth, what to dispute.",
+ "crumb": "Free invoice audit",
+ "body_class": "page-page",
+ "ld": [
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Which lessors qualify for the free audit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The free audit is offered for leases with qualifying lessors. Tell us who you lease from on the form and we confirm before you send anything. If yours doesn't qualify, we'll say so and tell you what a paid review would involve."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The audit of three months of invoices costs nothing and commits you to nothing. We do it because it's the fastest way to show what ongoing review would be worth to you, and because most fleets that see the findings keep us on."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does ongoing review cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A flat monthly retainer sized to your invoice volume, quoted with the findings so you can compare it to what the audit found."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will Ryder or Penske know we did this?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not from us. The audit is between you and ILC. If you later want us to dispute items, you choose whether we work behind the scenes or under our own name."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do we send invoices securely?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "After you submit the form we send a private upload link to a folder only your company and ILC can see. If you'd rather, a read-only login to your lessor portal lets us pull everything ourselves."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if you find nothing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Then you'll have independent confirmation that your lessor is billing you correctly, in writing, and you'll know exactly what to check yourself going forward. That happens, and it's still a good outcome."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you audit owned fleets too?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The invoice audit is built for leased fleets. For owned fleets we help with DOT compliance, fuel tax, the Fleet Record Program and lease-versus-own analysis."
+     }
+    }
+   ]
+  }
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    <p class="crumbs"><a href="/">Home</a><span>Free invoice audit</span></p>
+    <h1>The free lease invoice audit</h1>
+    <p class="lead">Three months of invoices and your lease schedules. In about two weeks you'll have written findings: what's billed wrong, what it's worth, and what we'd dispute first. If everything's clean, you'll know that too. No cost, no obligation. The free audit is offered for leases with qualifying lessors; tell us who you lease from and we'll confirm before you send anything.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap section-split split-7-5">
+    <div>
+      <form class="form" data-form="free-invoice-audit" data-label="Free invoice audit" data-queue="audit" data-upload="audit" novalidate data-thanks="We'll reply with a secure way to send your invoices and schedules, once we've confirmed your lessor qualifies.">
+        <div class="form-fields">
+          <div class="field"><label for="fa-name">Your name</label><input id="fa-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="fa-company">Company</label><input id="fa-company" name="company" type="text" autocomplete="organization" required></div>
+          <div class="field"><label for="fa-email">Work email</label><input id="fa-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="fa-phone">Phone <span class="opt">(optional)</span></label><input id="fa-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="fa-lessor">Who do you lease from?</label>
+            <select id="fa-lessor" name="lessor" required>
+              <option value="">Choose one</option>
+              <option>Ryder</option>
+              <option>Penske</option>
+              <option>Both Ryder and Penske</option>
+              <option>Another full-service lessor</option>
+              <option>We own our fleet</option>
+            </select>
+          </div>
+          <div class="field"><label for="fa-units">Units on lease</label>
+            <select id="fa-units" name="units" required>
+              <option value="">Choose one</option>
+              <option>1 to 10</option>
+              <option>11 to 25</option>
+              <option>26 to 75</option>
+              <option>76 to 200</option>
+              <option>More than 200</option>
+            </select>
+          </div>
+          <div class="field full"><label for="fa-reason">What's prompting this?</label>
+            <select id="fa-reason" name="reason">
+              <option>The invoices look wrong and we can't prove it</option>
+              <option>A renewal or replacement is coming up</option>
+              <option>We just got a turn-in or damage bill</option>
+              <option>A rate increase or CPI letter arrived</option>
+              <option>We want a second opinion on the lessor relationship</option>
+              <option>Just curious what you'd find</option>
+            </select>
+          </div>
+          <div class="field full"><label for="fa-message">Anything we should know? <span class="opt">(optional)</span></label><textarea id="fa-message" name="message" placeholder="Locations, number of invoices a month, what's been bugging you."></textarea></div>
+          <div class="gotcha" aria-hidden="true"><label for="fa-gotcha">Leave this field empty</label><input id="fa-gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="form-actions">
+            <button class="btn btn-primary btn-lg" type="submit">Request the free audit</button>
+            <span class="small">We confirm your lessor qualifies, then reply with a secure way to send files. Nothing is shared with any lessor.</span>
+          </div>
+        </div>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+    <aside>
+      <h2 style="font-size:var(--fs-4)">What happens next</h2>
+      <ol class="steps" style="grid-template-columns:1fr;gap:1.25rem">
+        <li><h3 style="font-size:var(--fs-3)">We confirm and send a link</h3><p>Once we've confirmed your lessor qualifies, you get a secure upload link for your invoices and schedules, or a request for read-only portal access if that's easier.</p></li>
+        <li><h3 style="font-size:var(--fs-3)">We audit every line</h3><p>Fixed charges against the schedule, mileage against the source, subs, maintenance, fees, tolls, taxes and anything on a unit you no longer have.</p></li>
+        <li><h3 style="font-size:var(--fs-3)">You get written findings</h3><p>What's wrong, what it's worth, what we'd dispute first, and a flat quote for ongoing review if you want it. No pressure either way.</p></li>
+      </ol>
+      <hr>
+      <p class="small muted">Want to see the kind of thing we look for? Type one statement into the <a href="/tools/invoice-check/">invoice self-check</a>.</p>
+      <hr>
+      <h2 style="font-size:var(--fs-4)">What we'll need</h2>
+      <ul class="checks compact">
+        <li>The last three months of lessor invoices or statements (PDF is fine)</li>
+        <li>Your lease schedules, as signed</li>
+        <li>Mileage reports or telematics access, if you have them</li>
+        <li>A contact in accounts payable for questions</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>Questions before you send anything</h2>
+      <p class="lead">Fair ones. Here are straight answers.</p>
+    </div>
+    <div class="faq">
+      <details class="faq-item"><summary>Which lessors qualify for the free audit?</summary><div class="faq-answer">The free audit is offered for leases with qualifying lessors. Tell us who you lease from on the form and we confirm before you send anything. If yours doesn't qualify, we'll say so and tell you what a paid review would involve.</div></details>
+      <details class="faq-item"><summary>Is it really free?</summary><div class="faq-answer">Yes. The audit of three months of invoices costs nothing and commits you to nothing. We do it because it's the fastest way to show what ongoing review would be worth to you, and because most fleets that see the findings keep us on.</div></details>
+      <details class="faq-item"><summary>What does ongoing review cost?</summary><div class="faq-answer">A flat monthly retainer sized to your invoice volume, quoted with the findings so you can compare it to what the audit found.</div></details>
+      <details class="faq-item"><summary>Will Ryder or Penske know we did this?</summary><div class="faq-answer">Not from us. The audit is between you and ILC. If you later want us to dispute items, you choose whether we work behind the scenes or under our own name.</div></details>
+      <details class="faq-item"><summary>How do we send invoices securely?</summary><div class="faq-answer">After you submit the form we send a private upload link to a folder only your company and ILC can see. If you'd rather, a read-only login to your lessor portal lets us pull everything ourselves.</div></details>
+      <details class="faq-item"><summary>What if you find nothing?</summary><div class="faq-answer">Then you'll have independent confirmation that your lessor is billing you correctly, in writing, and you'll know exactly what to check yourself going forward. That happens, and it's still a good outcome.</div></details>
+      <details class="faq-item"><summary>Do you audit owned fleets too?</summary><div class="faq-answer">The invoice audit is built for leased fleets. For owned fleets we help with DOT compliance, fuel tax, the Fleet Record Program and lease-versus-own analysis.</div></details>
+    </div>
+  </div>
+</section>

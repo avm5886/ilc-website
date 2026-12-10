@@ -1,0 +1,8 @@
+# built output: the host runs `python3 build.py`
+dist/
+preview/
+__pycache__/
+*.pyc
+.og-card.html
+.DS_Store
+Thumbs.db

@@ -1,0 +1,113 @@
+<!--
+{
+ "title": "CPI Rate Increase Checker for Truck Leases | ILC",
+ "description": "Enter your lease rate, the two CPI index values and the cap. See the highest increase your truck lease allows and how far the lessor's new rate is above it.",
+ "crumb": "CPI rate increase checker",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["Which CPI index do truck leases use?", "Most Ryder and Penske schedules name the Consumer Price Index for All Urban Consumers (CPI-U), U.S. city average, all items, not seasonally adjusted. The Bureau of Labor Statistics publishes it monthly as series CUUR0000SA0. Your lease is what counts: use the series it names."],
+  ["Where do I find the two index values?", "The base value is the index for the month your lease names as the starting point, or the month of the last adjustment. The current value is the index for the month the clause says to measure to. Both are on bls.gov, and both should be on the lessor's letter. If the letter shows only a percentage, ask for the two values."],
+  ["Does the whole rate go up by CPI?", "Not always. Some schedules adjust the full fixed charge and mileage rate; others adjust a stated share, on the reasoning that the truck's cost was fixed when it was bought. The share is in the adjustment clause, and it is one of the most valuable terms to negotiate."],
+  ["What if the increase started before my anniversary date?", "Then the months before the allowed date were billed at the wrong rate. Enter the old rate as the allowed rate for those months and the difference is a credit to ask for."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>CPI rate increase checker</h1>
+    <p class="lead">The letter says your rate is going up "per the CPI clause." Enter what the clause says and see the highest rate it allows, and what the new rate overbills if it is higher.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="cpi">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>Your rate before the increase</legend>
+          <div class="field-row">
+            <div class="field"><label for="cpi-fixed">Fixed charge per unit</label><div class="affix"><span>$</span><input id="cpi-fixed" name="fixed" inputmode="decimal" placeholder="3410.00"></div></div>
+            <div class="field"><label id="cpi-period-l">Billed</label>
+              <div class="seg" role="radiogroup" aria-labelledby="cpi-period-l">
+                <label><input type="radio" name="period" value="month" id="cpi-period-m" checked><span>Monthly</span></label>
+                <label><input type="radio" name="period" value="week" id="cpi-period-w"><span>Weekly</span></label>
+              </div>
+            </div>
+          </div>
+          <div class="field"><label for="cpi-mile">Mileage rate <span class="opt">(optional)</span></label><div class="affix"><span>$</span><input id="cpi-mile" name="mile" inputmode="decimal" placeholder="0.0921"><span>/ mile</span></div></div>
+        </fieldset>
+        <fieldset>
+          <legend>The index</legend>
+          <div class="field"><label id="cpi-mode-l">I have</label>
+            <div class="seg" role="radiogroup" aria-labelledby="cpi-mode-l">
+              <label><input type="radio" name="mode" value="index" id="cpi-mode-i" checked><span>The two index values</span></label>
+              <label><input type="radio" name="mode" value="pct" id="cpi-mode-p"><span>Only the percentage</span></label>
+            </div>
+          </div>
+          <div class="field-row" data-mode="index">
+            <div class="field"><label for="cpi-base">Index at the base month</label><input id="cpi-base" name="base" inputmode="decimal" placeholder="300.000"></div>
+            <div class="field"><label for="cpi-now">Index at the new month</label><input id="cpi-now" name="now" inputmode="decimal" placeholder="309.000"></div>
+          </div>
+          <div class="field" data-mode="pct" hidden><label for="cpi-pct">CPI change</label><div class="affix"><input id="cpi-pct" name="pct" inputmode="decimal" placeholder="3.0"><span>%</span></div></div>
+          <p class="hint note">Placeholder values are examples. Use the values printed on your letter or from <a href="https://www.bls.gov/cpi/data.htm" rel="noopener">bls.gov</a>.</p>
+        </fieldset>
+        <fieldset>
+          <legend>What your clause says</legend>
+          <div class="field-row three">
+            <div class="field"><label for="cpi-sf">Share of fixed charge that adjusts</label><div class="affix"><input id="cpi-sf" name="shareFixed" inputmode="decimal" value="100"><span>%</span></div></div>
+            <div class="field"><label for="cpi-sm">Share of mileage rate that adjusts</label><div class="affix"><input id="cpi-sm" name="shareMile" inputmode="decimal" value="100"><span>%</span></div></div>
+            <div class="field"><label for="cpi-cap">Annual cap <span class="opt">(if any)</span></label><div class="affix"><input id="cpi-cap" name="cap" inputmode="decimal" placeholder="none"><span>%</span></div></div>
+          </div>
+          <label class="check-row" style="margin-top:0.9rem"><input type="checkbox" name="decrease" id="cpi-dec"><span>My lease lowers rates when the index falls</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>What the lessor billed <span class="opt" style="font-family:var(--font-body);font-weight:400;font-size:var(--fs-1)">(to compare)</span></legend>
+          <div class="field-row">
+            <div class="field"><label for="cpi-bf">New fixed charge per unit</label><div class="affix"><span>$</span><input id="cpi-bf" name="billedFixed" inputmode="decimal" placeholder="3526.00"></div></div>
+            <div class="field"><label for="cpi-bm">New mileage rate</label><div class="affix"><span>$</span><input id="cpi-bm" name="billedMile" inputmode="decimal" placeholder="0.0952"></div></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="cpi-units">Units on this rate</label><input id="cpi-units" name="units" inputmode="numeric" value="1"></div>
+            <div class="field"><label for="cpi-miles">Miles per unit per month</label><input id="cpi-miles" name="miles" inputmode="numeric" placeholder="4500"></div>
+          </div>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>How the math works</h2>
+      <p class="lead">One division and one multiplication. The errors are in the inputs.</p>
+    </div>
+    <div class="prose">
+      <p>A CPI clause measures how far a published index moved between two months and raises your rate by that percentage, or by a share of it. The checker divides the new index value by the base value, applies the cap if your lease has one, and multiplies the result into the part of your rate that the clause says adjusts.</p>
+      <h3>Five things to verify on every letter</h3>
+      <ol>
+        <li><strong>The base month.</strong> Measured from the wrong month, the same index gives a different increase.</li>
+        <li><strong>The index series.</strong> All items or a regional index, seasonally adjusted or not. The lease names one.</li>
+        <li><strong>The effective date.</strong> Most clauses adjust on the schedule anniversary, not when the letter is written.</li>
+        <li><strong>The share that adjusts.</strong> A clause that adjusts half the fixed charge produces half the increase.</li>
+        <li><strong>The cap and any freeze.</strong> Some schedules cap the annual increase or freeze the rate for the first year or two.</li>
+      </ol>
+      <p>Read more in <a href="/insights/cpi-escalators-truck-leases/">CPI escalators in truck leases</a>.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Got the letter in front of you?|Send it with the schedule it refers to. We check the index, the base month, the cap and the date, free, in two business days.|Send the letter|/request/#cpi-letter-check|Read the CPI guide|/insights/cpi-escalators-truck-leases/}}

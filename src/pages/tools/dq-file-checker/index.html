@@ -1,0 +1,91 @@
+<!--
+{
+ "title": "DQ File Checker: Driver Qualification File Audit | ILC",
+ "description": "Tick what is in a driver's qualification file and enter four dates. See the gaps against 49 CFR Parts 391 and 382, the rule behind each and what is due next.",
+ "crumb": "DQ file checker",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["Who needs a driver qualification file?", "Every driver of a commercial motor vehicle in interstate commerce: in general, a vehicle or combination rated over 10,000 pounds, one placarded for hazardous materials, or one built to carry passengers above the federal thresholds. A CDL is not the test. A non-CDL driver of a 16,000-pound straight truck needs a file. Intrastate fleets follow their state's version of the rules."],
+  ["Is a paper medical card still proof for a CDL driver?", "For most CDL drivers, no. Medical examiners now send exam results to FMCSA electronically, the state posts them to the driving record, and the carrier's proof is a motor vehicle record showing current medical certification. FMCSA's nationwide allowance for relying on the paper card ended in October 2026, with Alaska-licensed drivers as the exception. Non-CDL drivers still carry the certificate, and the carrier keeps a copy. Check FMCSA's site for the current status."],
+  ["Is the annual list of violations still required?", "No. FMCSA removed the driver's annual list of violations in 2022. The annual motor vehicle record and the carrier's review of it remain."],
+  ["How long do I keep the file?", "For as long as the driver works for you and three years after. Items that are renewed, such as the annual record, the review note and medical documents, can be removed three years after the date they were created."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>DQ file checker</h1>
+    <p class="lead">Pick up one driver's file. Tick what is in it and enter four dates. The checker lists what is missing, the rule behind each item, and what comes due in the next sixty days.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="tool" data-tool="dq">
+      <form class="tool-in" novalidate>
+        <fieldset>
+          <legend>The driver</legend>
+          <div class="field"><label id="dq-cdl-l">This driver holds</label>
+            <div class="seg" role="radiogroup" aria-labelledby="dq-cdl-l">
+              <label><input type="radio" name="cdl" value="yes" id="dq-cdl-y" checked><span>A CDL</span></label>
+              <label><input type="radio" name="cdl" value="no" id="dq-cdl-n"><span>A regular license</span></label>
+            </div>
+          </div>
+          <p class="note" style="margin-top:0.8rem">No names or license numbers needed. Nothing here is saved anywhere but this browser.</p>
+        </fieldset>
+        <fieldset>
+          <legend>In the file today</legend>
+          <div data-dq-items style="display:grid;gap:0.8rem"></div>
+        </fieldset>
+        <fieldset>
+          <legend>The four clocks</legend>
+          <div class="field-row">
+            <div class="field"><label for="dq-mvr">Date of the last motor vehicle record</label><input id="dq-mvr" name="d_mvr" type="date"></div>
+            <div class="field"><label for="dq-review">Date of the last annual review</label><input id="dq-review" name="d_review" type="date"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="dq-med">Medical certification expires</label><input id="dq-med" name="d_med" type="date"></div>
+            <div class="field" data-cdl-only><label for="dq-query">Date of the last Clearinghouse query</label><input id="dq-query" name="d_query" type="date"></div>
+          </div>
+        </fieldset>
+      </form>
+      <div class="tool-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>What the checker covers</h2>
+      <p class="lead">One driver at a time. The hard part is doing it for all of them, every month.</p>
+    </div>
+    <div class="prose">
+      <p>The list follows 49 CFR 391.51 for the qualification file, 391.23 and 391.53 for the hiring investigation, and Part 382 for the drug and alcohol items that apply to CDL drivers. Items that renew on a clock are checked against today's date: the annual motor vehicle record, the annual review, medical certification and the Clearinghouse limited query.</p>
+      <p>Two things it does not judge: whether what is on a motor vehicle record disqualifies the driver, and whether your drug and alcohol testing program itself is complete. Both need a person.</p>
+      <h3>The gaps auditors find first</h3>
+      <ol>
+        <li>A motor vehicle record more than twelve months old.</li>
+        <li>Medical certification that lapsed, or a new card that never reached the file.</li>
+        <li>An annual record with no signed review.</li>
+        <li>A Clearinghouse query that was never repeated after the first year.</li>
+        <li>A roster that doesn't match who is actually driving.</li>
+      </ol>
+      <p>Read the full walkthrough in <a href="/insights/driver-qualification-file-checklist/">the driver qualification file checklist</a>, or print the <a href="/resources/dq-file-checklist/">one-page version</a>.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Would every file pass this afternoon?|Send a roster and a sample of files. We score each against Part 391 and tell you what to fix first, free.|Request the file health check|/request/#dq-file-health-check|How we run DOT compliance|/services/dot-compliance/}}

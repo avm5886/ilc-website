@@ -1,0 +1,68 @@
+<!--
+{
+ "title": "Lessor Charge Decoder: Is It Covered by My Lease? | ILC",
+ "description": "Look up a line on a Ryder or Penske lease invoice. See whether a full-service lease usually covers it, what to check and which document to ask the lessor for.",
+ "crumb": "Lessor charge decoder",
+ "type": "tool",
+ "body_class": "page-page page-tools",
+ "scripts": ["tools"],
+ "faq": [
+  ["How do I know what my lease covers?", "The master lease agreement describes what maintenance includes and excludes, and each schedule can add or remove items for a specific truck. Read the maintenance section, the substitute vehicle section and the customer responsibilities section. If a charge falls into a grey area, the repair order usually decides it."],
+  ["What is the difference between wear and damage?", "Wear is what miles and time do to a truck: tires going bald, brakes wearing down, a clutch wearing out. Damage is what an event does: a curb, a low bridge, a forklift. Under a full-service lease the lessor pays for wear and the customer pays for damage, and most disputes are about which one a repair was."],
+  ["The lessor says it was driver abuse. Now what?", "Ask how that was determined and by whom, and ask for the repair order with the technician's notes and photos. A finding of abuse is a claim the lessor has to support."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Lessor charge decoder</h1>
+    <p class="lead">Thirty-five lines that show up on full-service lease invoices. For each: whether the lease usually covers it, what to check before you pay, and the document that settles the question.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap" data-tool="decoder">
+    <div class="decoder-controls">
+      <label class="visually-hidden" for="decoder-q">Search charges</label>
+      <input type="search" id="decoder-q" placeholder="Search: substitute, tires, environmental, toll, turn-in…" autocomplete="off">
+      <div class="chips" role="group" aria-label="Filter by who usually pays">
+        <button type="button" class="chip" data-kind="all" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-kind="covered" aria-pressed="false">Usually the lessor's cost</button>
+        <button type="button" class="chip" data-kind="depends" aria-pressed="false">Depends on your schedule</button>
+        <button type="button" class="chip" data-kind="yours" aria-pressed="false">Usually your cost</button>
+        <span class="note" id="decoder-count" style="align-self:center;margin-left:0.4rem"></span>
+      </div>
+    </div>
+    <div class="charges">
+      {{charges}}
+    </div>
+    <p class="empty" hidden>No charge matches that search. <a href="/request/#general">Ask us about it</a> and we'll tell you what we've seen.</p>
+    <p class="note" style="margin-top:1.5rem">General guidance for full-service truck leases. Your master agreement and schedules decide what applies to you.</p>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap section-split">
+    <div class="sticky">
+      <h2>The rule underneath all of it</h2>
+      <p class="lead">Wear is the lessor's. Damage is yours. The argument is over which one it was.</p>
+    </div>
+    <div class="prose">
+      <p>A full-service lease bundles the truck with the cost of keeping it running. You pay a fixed charge and a mileage charge; the lessor maintains the vehicle. Anything billed on top of those two lines is either a service you asked for, a pass-through the lease permits, or a repair the lessor believes falls outside maintenance.</p>
+      <p>That last group is where the money is. A tire billed as road hazard that was simply worn out. A tow billed to you with the cause left blank. A substitute truck charged as a rental while yours sat in the lessor's shop. Each one turns on a document: the repair order, a photo, the schedule page.</p>
+      <p>Read <a href="/insights/wear-vs-damage-full-service-lease/">wear versus damage on a full-service lease</a> and <a href="/insights/how-to-dispute-a-lessor-invoice/">how to dispute a lessor invoice</a>.</p>
+      <h2>Questions</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>More free tools</h2></div>
+    {{tools|3}}
+  </div>
+</section>
+
+{{cta|Found a few of these on your invoices?|Send three months of statements and your schedules. We go through every line and tell you what to dispute.|Get the free audit|/free-invoice-audit/|Try the invoice self-check|/tools/invoice-check/}}

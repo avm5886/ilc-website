@@ -1,0 +1,83 @@
+<!--
+{
+ "title": "Toll, Fuel Card & GPS Reconciliation for Fleets | ILC",
+ "description": "Toll and fuel card transactions matched each month to where your telematics says each truck was, so charges your trucks never made stop getting paid.",
+ "crumb": "Toll, fuel card & GPS reconciliation",
+ "body_class": "page-service page-services",
+ "service": {"name": "Toll, fuel card and GPS reconciliation", "serviceType": "Fleet toll and fuel expense auditing"},
+ "faq": [
+  ["Which systems do you work with?", "The common telematics platforms, fuel card programs and toll accounts, including lessor-billed tolls. If a system can export a report, we can reconcile it."],
+  ["What if some trucks have no GPS?", "They are reconciled on what exists, such as odometer readings, dispatch records and fuel receipts, and listed separately so you can see which units carry the risk."],
+  ["Is this about catching drivers?", "It is about paying only for what your trucks used. Most exceptions turn out to be a transponder on the wrong truck, a toll on a unit you returned, or a card that was never cancelled. When something does point to misuse, you get the facts and decide what to do with them."],
+  ["How does this connect to fuel tax?", "The same mileage and fuel data builds your IFTA return. Reconciling it monthly means the quarterly return is already clean when it is due."]
+ ]
+}
+-->
+<section class="page-header">
+  <div class="wrap">
+    {{crumbs}}
+    <h1>Toll, fuel card and GPS reconciliation</h1>
+    <p class="lead">Your telematics knows where every truck was. Your toll and fuel card statements say where the money went. We match the two each month and hand you the lines that don't agree.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap section-split">
+    <aside class="sticky">
+      <h2 style="font-size:var(--fs-4)">Who it's for</h2>
+      <p>Fleets with telematics already installed, a fuel card program, and toll bills from a transponder account or a lessor.</p>
+      <h2 style="font-size:var(--fs-4)">What you get</h2>
+      <ul class="checks compact">
+        <li>A monthly exception list, by unit</li>
+        <li>Tolls on returned or wrong units disputed</li>
+        <li>A transponder and card inventory that's right</li>
+        <li>Fuel purchases checked against location and tank size</li>
+        <li>Clean data for the quarterly IFTA return</li>
+      </ul>
+      <p><a class="btn btn-primary" href="/request/#automation-consult">Ask about reconciliation</a></p>
+    </aside>
+    <div class="prose">
+      <h2 style="margin-top:0">What turns up</h2>
+      <h3>In the tolls</h3>
+      <ul>
+        <li>Tolls on a plate or transponder for a truck you turned in</li>
+        <li>A transponder moved to another truck and never reassigned</li>
+        <li>Tolls in a state the truck never entered that day</li>
+        <li>Violation fees where a working transponder should have read</li>
+        <li>Per-toll processing fees that your own account would remove</li>
+      </ul>
+      <h3>In the fuel</h3>
+      <ul>
+        <li>A purchase at a station the truck was nowhere near</li>
+        <li>More gallons than the tank holds</li>
+        <li>Two fills an hour apart</li>
+        <li>A card still active for a driver or a truck that has gone</li>
+        <li>A unit whose miles per gallon has dropped away from the fleet's</li>
+      </ul>
+
+      <h2>How it runs each month</h2>
+      <ol>
+        <li><strong>Pull.</strong> Toll activity, fuel card transactions and trip history for the same period.</li>
+        <li><strong>Match.</strong> Each transaction to a unit, a time and a place.</li>
+        <li><strong>List the exceptions.</strong> Only the lines that don't agree, each with the reason.</li>
+        <li><strong>Act.</strong> Disputes drafted for the toll agency, the card program or the lessor. Inventory fixes listed for your office.</li>
+        <li><strong>Report.</strong> What was found, what was recovered, and which units keep appearing.</li>
+      </ol>
+
+      <h2>Fuel that costs less to begin with</h2>
+      <p>Reconciliation finds the fuel you should not have paid for. The same data shows where your trucks fuel and what they pay there, so routes can favor the stops where your card price is best. For fleets that buy fuel from the lessor's island, we check price and gallons against the agreement as part of <a href="/services/invoice-auditing/">invoice auditing</a>.</p>
+
+      <h2>Questions fleets ask</h2>
+      {{faq}}
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="wrap">
+    <div class="section-head"><h2>Related</h2></div>
+    {{related|/insights/tolls-fuel-cards-vs-gps/|/services/fuel-tax/|/tools/fuel-tax-deadlines/}}
+  </div>
+</section>
+
+{{cta|One month of data is enough to see the pattern.|Send a month of toll and fuel card activity and give us read access to your telematics. We'll show you what doesn't match.|Ask about reconciliation|/request/#automation-consult|How we file fuel tax|/services/fuel-tax/}}
